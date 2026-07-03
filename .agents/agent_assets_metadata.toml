@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "y8DgFoXXxKRrbg9FDDk4T"
+uri = "file://attached_assets/generated_images/ocean_hero.png"
+type = "image"
+title = "vast ocean hero"

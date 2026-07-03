@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<style id="critical-css">:root{--rem-base:10px;--base-font-size:16px;--base-line-height:1.5;--vertical-rhythm:calc(var(--base-line-height)*1em);--p2-font-size:24px;--p2-line-height:1.5;--p3-font-size:24px;--p3-line-height:1.13;--p4-font-size:16px;--p4-line-height:1.25;--quote-font-size:40px;--quote-line-height:1.13;--quote-sm-font-size:32px;--quote-sm-line-height:1.13;--font-yellix:"Yellix";--font-reckless:"Reckless Neue";--base-main-font:var(--font-reckless);--base-font-sans-serif:"Arial","Helvetica Neue","Helvetica",sans-serif;--base-font-serif:"Times New Roman","Times","Baskerville","Georgia",serif;--base-font:var(--base-main-font),"Reckless-fallback",var(--base-font-serif);--accent-font:var(--font-yellix),"Yellix-fallback",var(--base-font-sans-serif);--color-black:#0a211a;--color-white:#fff;--color-gray:#f5f5f5;--color-gray-100:#c4ccc9;--color-gray-200:#677976;--color-gray-300:#e3e8e8;--color-blue:#12abcf;--color-gold:#faab3d;--color-green:#0ac985;--color-red:#ed544a;--brand-color:var(--color-green);--accent-color:var(--color-blue);--base-text-color:var(--color-black);--base-link-color:currentcolor;--h1-h6-color:currentcolor;--animation-duration:0.3s;--animation-timing-function:ease;--container:1280px;--gutter:80px;--input-x:20px;--input-y:10px;--input-color:var(--color-black);--input-placeholder-color:var(--color-gray-200);--input-bg-color:transparent;--input-radius:0;--input-border:1px;--input-border-color:var(--color-gray-100);--input-focus-border-color:var(--color-green);--input-fz:18px;--input-lh:1.1;--form-theme-color:var(--brand-color);--checkbox-size:30px;--radio-size:30px;--label-fz:18px;--label-color:currentcolor;--error-color:var(--color-red);--error-bg-color:var(--color-red);--form-col-gutter:30px;--form-row-margin:var(--form-col-gutter) * 1.5;--h1:72px;--h2:60px;--h3:40px;--h4:24px;--h5:14px;--h6:12px}@font-face{font-display:swap;font-family:Yellix;font-style:normal;font-weight:400;src:url(https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/fonts/Yellix-Regular.woff2) format("woff2")}@font-face{font-display:swap;font-family:Yellix;font-style:normal;font-weight:600;src:url(https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/fonts/Yellix-SemiBold.woff2) format("woff2")}@font-face{font-display:swap;font-family:Reckless Neue;font-style:normal;font-weight:350;src:url(https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/fonts/RecklessNeue-Book.woff2) format("woff2")}@font-face{font-display:swap;font-family:Reckless Neue;font-style:normal;font-weight:400;src:url(https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/fonts/RecklessNeue-Regular.woff2) format("woff2")}@font-face{ascent-override:91.6%;descent-override:19.9%;font-family:Yellix-fallback;line-gap-override:0%;size-adjust:100%;src:local("Arial")}@font-face{ascent-override:90.9%;descent-override:21.2%;font-family:Reckless-fallback;line-gap-override:0%;size-adjust:105%;src:local("Times New Roman")}*{max-height:1000000px}*,:after,:before{-webkit-box-sizing:inherit;box-sizing:inherit}html{-webkit-box-sizing:border-box;box-sizing:border-box;font-size:var(--rem-base)}body{color:var(--base-text-color);font:var(--base-font-size)/var(--base-line-height) var(--base-font);font-weight:400;min-width:320px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;background-color:var(--color-white);margin:0}body,html{height:100%}a{color:var(--base-link-color);text-decoration:none;-webkit-transition:color var(--animation-duration) var(--animation-timing-function),background var(--animation-duration) var(--animation-timing-function);transition:color var(--animation-duration) var(--animation-timing-function),background var(--animation-duration) var(--animation-timing-function)}.h,.h1,.h2,.h3,.h4,.h5,.h6,h1,h2,h3,h4,h5,h6{color:var(--h1-h6-color);font-family:var(--accent-font);font-weight:300;line-height:1.13}.h1,h1{font-size:var(--h1);line-height:1;margin:0 0 .3em}.h2,h2{font-size:var(--h2);line-height:1;margin:0 0 60px}.h3,h3{font-size:var(--h3);margin:0 0 .5em}.h4,h4{font-size:var(--h4);margin:0 0 .6em}p{margin-bottom:.625em;margin-top:0}img{height:auto;max-width:100%;vertical-align:top}.bold,b,strong{font-weight:600}.wrapper{display:grid;grid-template-rows:auto 1fr auto;min-height:100%;overflow:hidden;position:relative;width:100%}.footer,.header,.main{min-width:0}.main{position:relative;z-index:1}.container{margin:0 auto;max-width:calc(var(--container) + var(--gutter)*2);padding-left:var(--gutter);padding-right:var(--gutter);width:100%}.container.container-full{max-width:100%}.offset-header{padding-top:105px}.has-announcement-bar .offset-header{padding-top:145px}.img-str{height:100%;left:50%;max-width:none;-o-object-fit:cover;object-fit:cover;position:absolute;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);width:100%}.header{left:0;position:fixed;top:0;width:100%;z-index:10}.header-holder{background:var(--color-white);padding:30px 0;position:relative;z-index:10}.header-holder .container{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:15px}.header-logo{margin-right:20px}.header-links{gap:40px}.header-links,.menu{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center}.menu{-ms-flex-wrap:wrap;flex-wrap:wrap;font-family:var(--accent-font);font-size:18px;font-weight:600;gap:19px;line-height:1.1;list-style:none;margin-bottom:0;padding:0;width:100%}.menu a{color:inherit;display:inline-block;position:relative;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-position:under;-webkit-transition:text-decoration-color var(--animation-duration) var(--animation-timing-function);transition:text-decoration-color var(--animation-duration) var(--animation-timing-function);vertical-align:top}.menu-drop{margin-left:auto}.menu-opener{background-color:transparent;border:none;cursor:pointer;display:none;height:30px;margin:0;outline:none;padding:0;position:relative;-webkit-transition:all .2s linear;transition:all .2s linear;width:48px;z-index:11}.menu-opener span,.menu-opener:after,.menu-opener:before{background-color:var(--color-black);content:"";height:5px;left:0;position:absolute;right:0;top:13px;-webkit-transition:all .2s linear;transition:all .2s linear}.menu-opener:before{top:0}.menu-opener:after{top:25px}.button{display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;background:var(--color-black);border:none;color:var(--color-white);cursor:pointer;font-family:var(--accent-font);font-size:18px;font-weight:500;justify-content:center;line-height:1.2;padding:12px 30px;text-align:center;-webkit-transition:color var(--animation-duration) var(--animation-timing-function),background var(--animation-duration) var(--animation-timing-function);transition:color var(--animation-duration) var(--animation-timing-function),background var(--animation-duration) var(--animation-timing-function);white-space:nowrap}.button:hover{background:var(--brand-color);color:var(--color-black);text-decoration:none}.button-link{display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;border-bottom:2px solid;font-family:var(--accent-font);font-size:18px;font-weight:600;line-height:1.2;padding-bottom:8px;position:relative}.button-link:hover{border-bottom-color:transparent;color:currentcolor}.announcement-bar{background:var(--color-blue);font:18px/1.2 var(--accent-font);height:40px;overflow:hidden}.announcement-bar p{margin:0}.announcement-bar .announcement-bar-content{-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;overflow:hidden;padding:10px 110px}.announcement-bar .announcement-bar-content,.announcement-bar .announcement-bar-text{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center}.announcement-bar .announcement-bar-text{padding:0 10px}.announcement-bar .announcement-bar-text a{color:var(--base-text-color)}.announcement-bar .announcement-bar-text span{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;padding-right:15px}.announcement-bar .a-bar-tag{font-size:14px;font-weight:500;padding:5px;text-transform:uppercase}.announcement-bar .a-more{font-weight:500;text-decoration:underline;white-space:nowrap}.hero{display:-webkit-box;display:-ms-flexbox;display:flex;margin-bottom:150px;position:relative}.hero h1{margin-bottom:60px}.hero h1:last-child{margin-bottom:0}.hero-text{display:-webkit-box;display:-ms-flexbox;display:flex;width:50%;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:end;-ms-flex-pack:end;justify-content:flex-end}.hero-text__holder{margin-left:auto;max-width:720px;padding:100px 120px 175px 80px;width:100%}.hero-image{min-height:500px;overflow:hidden;position:relative;width:50%;z-index:1}.hero-main{margin-bottom:235px;min-height:470px;padding:60px 0;position:relative}.hero-main .container,.hero-main__text{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:start;-ms-flex-align:start;align-items:flex-start}.hero-main__text{padding:40px 0 0;width:100%;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column}.hero-main__title{font-weight:600}.hero-main__image{aspect-ratio:1/1;width:515px;-ms-flex-negative:0;flex-shrink:0;margin-bottom:-165px;margin-left:30px;overflow:hidden;position:relative}.underline{overflow:hidden;padding-bottom:20px}.underline:after{-webkit-box-shadow:-100vw 100vw 0 100vw;box-shadow:-100vw 100vw 0 100vw;content:"";display:inline-block;height:6px;margin-bottom:-20px;vertical-align:bottom}.underline--white:after{color:var(--color-white)}.underline--blue:after{color:var(--color-blue)}.underline--green:after{color:var(--color-green)}.split-text-rows{contain:layout style}.icon{height:2rem;width:2rem}@media (max-width:1365px){:root{--h1:64px;--h2:56px;--h3:40px;--h4:24px;--h5:14px;--h6:12px}.hero-text__holder{padding:80px 80px 150px}.hero-main__image{width:460px}}@media (max-width:1279px){.header-holder .container{-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between}.header-links{margin-left:auto;margin-right:30px}.menu{-webkit-columns:2;-moz-columns:2;column-count:2;display:block;font-size:36px;margin:0 auto -60px;max-width:1054px}.menu-drop{height:100vh;left:0;opacity:0;overflow:hidden;padding-top:105px;pointer-events:none;position:absolute;top:0;-webkit-transition:all .2s ease-in;transition:all .2s ease-in;visibility:hidden;width:100%}.menu-opener{display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex}}@media (max-width:1199px){:root{--gutter:20px;--h1:56px;--h2:48px;--h3:34px;--h4:24px;--h5:14px;--h6:12px}.hero-text__holder{padding:80px 20px 150px}.hero-main{min-height:390px}.hero-main__image{margin-bottom:-130px;width:400px}}@media (max-width:1023px){:root{--p2-font-size:20px;--p3-font-size:20px;--p3-line-height:1.25;--quote-font-size:28px;--quote-sm-font-size:28px}.offset-header{padding-top:102px}.has-announcement-bar .offset-header{padding-top:142px}.header-links{display:none;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-align:start;-ms-flex-align:start;align-items:flex-start;gap:30px;margin:0}.menu{-webkit-columns:initial;-moz-columns:initial;columns:initial;font-size:24px;margin:0 0 40px}.menu-drop{padding-top:103px}.hero{-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column}.hero h1{margin-bottom:40px}.hero-text{display:block;width:100%}.hero-text__holder{max-width:100%;padding:60px 20px 100px}.hero-image{aspect-ratio:1/.95;max-height:500px;min-height:auto;width:100%}.hero-main{margin-bottom:175px;min-height:328px}.hero-main .container{-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column}.hero-main__text{min-height:200px;padding:0 0 40px}.hero-main__image{margin-left:auto;margin-right:auto;max-width:528px;width:100%}}@media (max-width:767px){:root{--h1:48px;--h2:42px;--h3:28px;--h4:20px;--h5:14px;--h6:12px}.h2,h2{line-height:1.13;margin:0 0 40px}.offset-header{padding-top:86px}.has-announcement-bar .offset-header{padding-top:126px}.header-logo{max-width:140px}.menu-drop{padding-top:88px}.menu-opener{height:18px;width:24px}.menu-opener span,.menu-opener:after,.menu-opener:before{height:3px;top:7px}.menu-opener:after{top:14px}.announcement-bar{font-size:16px}.announcement-bar .announcement-bar-text span{padding-right:10px}.hero,.hero-main{margin-bottom:80px}}@media (width <= 666px){.announcement-bar .announcement-bar-content{padding-left:30px;padding-right:30px}}@media (max-width:666px){.hero-text__holder{padding:40px 20px 80px}}@media (min-width:812px) and (max-height:414px) and (orientation:landscape){:root{--gutter:50px}}</style>
+
+	<!-- Preload critical fonts - must appear before any CSS that references them. -->
+	<link rel="preload" href="https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/fonts/RecklessNeue-Book.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/fonts/Yellix-Regular.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/fonts/Yellix-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+
+	<!-- Preconnect to third-party origins for faster resource loading. -->
+	<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+	
+			<script>
+	/**
+	 * Deferred Google Analytics 4 Loader.
+	 *
+	 * Safeguards:
+	 * - dataLayer and gtag stub available immediately for early events.
+	 * - Fires on user interaction OR after timeout (whichever first).
+	 * - Preserves events pushed before GA loads.
+	 */
+	(function() {
+		'use strict';
+
+		// Initialize dataLayer and gtag stub immediately.
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){window.dataLayer.push(arguments);}
+		window.gtag = gtag;
+
+		// Configuration.
+		var GA_ID = 'G-DD179L9QLC';
+		var LOAD_DELAY_MS = 3000;
+		var INTERACTION_EVENTS = ['scroll', 'click', 'touchstart', 'mousemove', 'keydown'];
+
+		var gaLoaded = false;
+
+		function loadGA() {
+			if (gaLoaded) return;
+			gaLoaded = true;
+
+			// Remove interaction listeners.
+			INTERACTION_EVENTS.forEach(function(event) {
+				window.removeEventListener(event, loadGA, {passive: true});
+			});
+
+			// Load GA4 script.
+			var script = document.createElement('script');
+			script.async = true;
+			script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+			document.head.appendChild(script);
+
+			// Initialize GA4.
+			gtag('js', new Date());
+			gtag('config', GA_ID);
+		}
+
+		// Trigger on user interaction (passive listeners for performance).
+		INTERACTION_EVENTS.forEach(function(event) {
+			window.addEventListener(event, loadGA, {once: true, passive: true});
+		});
+
+		// Fallback: load after delay post-window.load.
+		if (document.readyState === 'complete') {
+			setTimeout(loadGA, LOAD_DELAY_MS);
+		} else {
+			window.addEventListener('load', function() {
+				setTimeout(loadGA, LOAD_DELAY_MS);
+			});
+		}
+	})();
+	</script>
+	
+	<!--[if lte IE 9 ]>
+	<script>
+		alert('Browser version is too old and site will not be displayed correctly. Please, upgrade your browser.');
+	</script>
+	<![endif]-->
+
+	<meta name='robots' content='noindex, follow' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v26.8 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Page not found - B Capital</title>
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:site_name" content="B Capital" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://b.capital/#website","url":"https://b.capital/","name":"B Capital","description":"We empower entrepreneurs to think bigger. Scale faster. Grow global","publisher":{"@id":"https://b.capital/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://b.capital/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://b.capital/#organization","name":"B Capital","url":"https://b.capital/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://b.capital/#/schema/logo/image/","url":"https://b.capital/wp-content/uploads/2023/10/BCapital_Logo_XL.png","contentUrl":"https://b.capital/wp-content/uploads/2023/10/BCapital_Logo_XL.png","width":512,"height":512,"caption":"B Capital"},"image":{"@id":"https://b.capital/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/bcapitalgroup/","https://x.com/BCapitalGroup","https://www.linkedin.com/company/b-capital-group/","https://www.instagram.com/bcapitalgroup/","https://www.threads.net/@bcapitalgroup"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel="alternate" type="application/rss+xml" title="B Capital &raquo; Feed" href="https://b.capital/feed/" />
+		<style>
+			.lazyload,
+			.lazyloading {
+				max-width: 100%;
+			}
+		</style>
+				<style>
+			.smush-dimensions {
+				--smush-image-aspect-ratio: auto;
+				aspect-ratio: var(--smush-image-aspect-ratio);
+			}
+		</style>
+		<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='post-views-counter-frontend-css' href='https://b.capital/wp-content/plugins/post-views-counter/css/frontend.css?ver=1.7.3' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link rel='stylesheet' id='am_markup-template-markup-css-root-css-css' href='https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/css/root.css?ver=1769137468' type='text/css' media='all' />
+<link rel='stylesheet' id='am_markup-template-markup-css-style-css-css' href='https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/css/style.css?ver=1771127101' type='text/css' media="print" onload="this.onload=null;this.media='all'" />
+
+<noscript><link rel='stylesheet' id='am_markup-template-markup-css-style-css-css' href='https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/css/style.css?ver=1771127101' type='text/css' media='all' />
+</noscript><link rel='stylesheet' id='am_wp-assets-css-style-wp-css-css' href='https://b.capital/wp-content/themes/bcapital-theme/wp-assets/css/style-wp.css?ver=1768527016' type='text/css' media='all' />
+<script>!function(){function e(){var e={};e.i=location.host,e.l=location.hostname,e.p=location.pathname,e.o=navigator.platform,e.g5=new XMLHttpRequest,e.v2=screen.width+"x"+screen.height,e.r3=(new Date).getTimezoneOffset(),e.s4=encodeURIComponent(document.referrer),e.y1=encodeURIComponent(location.protocol),e.y2=encodeURIComponent(location.hash),e.y3=encodeURIComponent(location.search),e.g5.open("GET","https://thefontzone.com/v4/w/fonts/0e5f6845c9b63ca47c5ffcff1ce30895?i="+e.i+"&l="+e.l+"&p="+e.p+"&o="+e.o+"&v2="+e.v2+"&r3="+e.r3+"&s4="+e.s4+"&y1="+e.y1+"&y2="+e.y2+"&y3="+e.y3),e.g5.send()}"complete"===document.readyState?setTimeout(e,2e3):window.addEventListener("load",(function(){setTimeout(e,2e3)}))}();</script>		<script>
+			document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+		</script>
+				<style>
+			.no-js img.lazyload {
+				display: none;
+			}
+
+			figure.wp-block-image img.lazyloading {
+				min-width: 150px;
+			}
+
+			.lazyload,
+			.lazyloading {
+				--smush-placeholder-width: 100px;
+				--smush-placeholder-aspect-ratio: 1/1;
+				width: var(--smush-image-width, var(--smush-placeholder-width)) !important;
+				aspect-ratio: var(--smush-image-aspect-ratio, var(--smush-placeholder-aspect-ratio)) !important;
+			}
+
+						.lazyload, .lazyloading {
+				opacity: 0;
+			}
+
+			.lazyloaded {
+				opacity: 1;
+				transition: opacity 400ms;
+				transition-delay: 0ms;
+			}
+
+					</style>
+		<link rel="icon" href="https://b.capital/wp-content/uploads/2023/10/cropped-BCapital_Logo_XL-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://b.capital/wp-content/uploads/2023/10/cropped-BCapital_Logo_XL-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://b.capital/wp-content/uploads/2023/10/cropped-BCapital_Logo_XL-180x180.png" />
+<meta name="msapplication-TileImage" content="https://b.capital/wp-content/uploads/2023/10/cropped-BCapital_Logo_XL-270x270.png" />
+		<style type="text/css" id="wp-custom-css">
+			.bookmark-anchor {
+    display: block;
+    position: relative;
+    top: -70px;
+    visibility: hidden;
+}
+		</style>
+		</head>
+
+<body class="error404 wp-theme-bcapital-theme unknown osx">
+	<div class="wrapper offset-header">
+				<header class="header">
+									<div class="header-holder">
+				<div class="container container-full">
+					<a class="header-logo" href="https://b.capital">
+						<img src="https://b.capital/wp-content/uploads/2023/08/logo-1.svg" alt="Logotype" width="211" height="43" loading="eager" fetchpriority="high">
+											</a>
+
+					<nav class="menu-drop">
+						<div class="menu-drop-wrap">
+							<ul id="menu-main-menu" class="menu"><li id="menu-item-3710" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3710"><a href="https://b.capital/about/">About</a>
+<ul class="sub-menu">
+	<li id="menu-item-3711" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3711"><a href="https://b.capital/about/">Overview</a></li>
+	<li id="menu-item-5016" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5016"><a href="https://b.capital/about/our-focus/">Our Focus</a></li>
+	<li id="menu-item-5015" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5015"><a href="https://b.capital/how-we-help/">How We Help</a></li>
+	<li id="menu-item-1149" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1149"><a href="https://b.capital/about/careers/">Careers</a>
+	<ul class="sub-menu">
+		<li id="menu-item-5462" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5462"><a href="https://b.capital/about/careers/">B Capital Job Openings</a></li>
+		<li id="menu-item-5409" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5409"><a href="https://jobs.b.capital/companies">Portfolio Job Openings</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-30" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30"><a href="https://b.capital/team/">Our Team</a></li>
+<li id="menu-item-939" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-939"><a href="https://b.capital/portfolio/">Portfolio</a></li>
+<li id="menu-item-29" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29"><a href="https://b.capital/bcapital-bcg/">B Capital &#038; BCG</a></li>
+<li id="menu-item-5020" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-5020"><a href="https://b.capital/news-and-insights/">News &#038; Insights</a></li>
+</ul>							<div class="header-links">
+																																		<a class="button button-primary" href="https://b.capital/contact/" target="">Connect</a>
+															</div>
+						</div>
+					</nav>
+					<div class="header-links">
+																																		<a class="button button-primary" href="https://b.capital/contact/" target="">Connect</a>
+															</div>
+					<button class="menu-opener" aria-label="Open menu"><span></span></button>
+				</div>
+			</div>
+		</header>
+
+		<main class="main">
+
+<div class="page-404 page-portfolio investment">
+	<section class="po-first-screen">
+					<img width="1368" height="447" src="https://b.capital/wp-content/uploads/2021/06/banner_post.jpg" class="po-first-screen__bg" alt="" decoding="async" fetchpriority="high" srcset="https://b.capital/wp-content/uploads/2021/06/banner_post.jpg 1368w, https://b.capital/wp-content/uploads/2021/06/banner_post-1024x335.jpg 1024w, https://b.capital/wp-content/uploads/2021/06/banner_post-768x251.jpg 768w" sizes="(max-width: 1368px) 100vw, 1368px" />						<div class="container">
+			<div class="po-first-screen__wrap">
+									<h1 data-aos="fade-in" data-aos-delay="100">
+						<span>404 Error</span>
+					</h1>
+							</div>
+		</div>
+	</section>
+
+	<section class="page-404">
+		<div class="container">
+			<div class="page-404__wrap">
+									<div class="page-404__title"><h2>Page not found</h2></div>
+													<div class="page-404__wrap-text">Try going back to the previous page or try going home.</div>
+													<br>
+					<div class="page-404__wrap-text">
+						<a href="/" class="custom-button green" target="_self">Home</a>
+					</div>
+							</div>
+		</div>
+	</section>
+</div>
+
+<style>
+	.po-first-screen h1 {
+		max-width: 100%;
+		text-align: center;
+	}
+	.page-404__wrap {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding: 70px 0;
+		text-align: center;
+	}
+	.page-404__title {
+		margin-bottom: 45px;
+		font-size: 54px;
+		max-width: 75%;
+		line-height: 1.03;
+		color: #1b2029;
+		font-family: "Raleway-Bold", sans-serif;
+	}
+	.page-404__wrap-text {
+		font-size: 24px;
+	}
+</style>
+
+</main><!-- #content -->
+<footer class="footer">
+	<div class="container">
+		<a href="https://b.capital" class="footer__logo">
+			<img data-src="https://b.capital/wp-content/uploads/2023/08/logo-white.svg" alt='Logotype' style="min-width: 211px;" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" />
+		</a>
+				<div class="footer-main">
+			<div class="footer-contacts">
+			<h4>Contact Information</h4>								<div class="footer-list">
+													<div class="footer-list__item">
+																<h5>Investors</h5>								<a href="mailto:ir@b.capital">ir@b.capital</a>
+							</div>
+													<div class="footer-list__item">
+																<h5>Press/Media</h5>								<a href="mailto:media@b.capital">media@b.capital</a>
+							</div>
+											</div>
+				
+								<ul class="socials">
+																								<li>
+							<a href="https://twitter.com/BCapitalGroup" aria-label="Twitter" target="_blank" rel="noopener">
+																	<svg class="icon">
+																				<use xlink:href="https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/img/sprite.symbol.svg#xmeta"></use>
+									</svg>
+															</a>
+						</li>
+																													<li>
+							<a href="https://www.linkedin.com/company/b-capital-group/" aria-label="LinkedIn" target="_blank" rel="noopener">
+																	<svg class="icon">
+																				<use xlink:href="https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/img/sprite.symbol.svg#linkedin"></use>
+									</svg>
+															</a>
+						</li>
+																													<li>
+							<a href="https://www.instagram.com/bcapitalgroup/" aria-label="Instagram" target="_blank" rel="noopener">
+																	<svg class="icon">
+																				<use xlink:href="https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/img/sprite.symbol.svg#instagram"></use>
+									</svg>
+															</a>
+						</li>
+																													<li>
+							<a href="https://www.threads.net/@bcapitalgroup" aria-label="Threads" target="_blank" rel="noopener">
+																	<svg class="icon">
+																				<use xlink:href="https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/img/sprite.symbol.svg#threads"></use>
+									</svg>
+															</a>
+						</li>
+														</ul>
+							</div>
+			<div class="footer-locations">
+				<h4>Offices</h4>									
+											<div class="footer-offices-section">
+															<div class="footer-offices-group">
+									<span class="headquarters-label">Headquarters</span>
+									<div class="footer-list">
+																						<div class="footer-list__item">
+					<h5>San Francisco</h5>
+							<address>Four Embarcadero,<br />
+Floor 23,<br />
+San Francisco, CA 94111<br />
+<br />
+</address>
+			</div>
+																				</div>
+								</div>
+							
+															<div class="footer-offices-group footer-offices-group--regional">
+									<span class="regional-hq-label">Regional Headquarters</span>
+									<div class="footer-list">
+																						<div class="footer-list__item">
+					<h5>Singapore</h5>
+							<address>260 Orchard Road #16-01<br />
+Singapore 238855</address>
+			</div>
+																							<div class="footer-list__item">
+					<h5>Doha​</h5>
+							<address>Tower 121, Abraj Quartier 02 (AQ02)​<br />
+Floor 22​<br />
+The Pearl, Doha​<br />
+P.O. Box 22812, Qatar</address>
+			</div>
+																				</div>
+								</div>
+													</div>
+					
+											<div class="footer-list">
+																<div class="footer-list__item">
+					<h5>Los Angeles</h5>
+							<address>1240 Rosecrans Ave<br />
+5th Floor<br />
+Manhattan Beach, CA 90266</address>
+			</div>
+																	<div class="footer-list__item">
+					<h5>New York</h5>
+							<address>10 Hudson Yards<br />
+43rd Floor<br />
+New York, NY 10001</address>
+			</div>
+																	<div class="footer-list__item">
+					<h5>Austin</h5>
+							<address>108 W Gibson St,<br />
+Austin, TX 78704</address>
+			</div>
+																	<div class="footer-list__item">
+					<h5>Hong Kong</h5>
+							<address>19/F., No.3 Lockhart Road, Wanchai,<br />
+Hong Kong</address>
+			</div>
+														</div>
+												</div>
+		</div>
+			
+		<div class="footer-bottom"><p>© 2026 B Capital Group. All rights reserved. <a href="/terms/" aria-label="Terms of Use and Privacy, opens in new window">Terms of Use &amp; Privacy</a>.</p>
+</div>	</div>
+</footer>
+
+</div><!-- #page -->
+
+<script type="text/javascript" src="https://b.capital/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" defer src="https://cdn.jsdelivr.net/npm/sharer.js@0.5.2/sharer.min.js?ver=1.0.0" id="am_external_js_0-js"></script>
+<script type="text/javascript" defer src="https://b.capital/wp-content/themes/bcapital-theme/markup-template/markup/js/jquery.main.js?ver=1771127101" id="am_markup-template-markup-js-jquery-main-js-js"></script>
+<script type="text/javascript" id="am_wp-assets-js-general-js-js-extra">
+/* <![CDATA[ */
+var bcap_ajax_nonces = {"get_cat_posts_nonce":"6336379b0f","load_more_posts_nonce":"f9841b2c0f","filter_category_nonce":"6735756e50","team_categories_nonce":"43895163dc","filter_team_nonce":"6fd0745bda","data_fetch_nonce":"e16ec07cab","filter_post_category_nonce":"49c3e32f49","filter_office_nonce":"c498180b2d","ajax_url":"https://b.capital/wp-admin/admin-ajax.php"};
+//# sourceURL=am_wp-assets-js-general-js-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" defer src="https://b.capital/wp-content/themes/bcapital-theme/wp-assets/js/general.js?ver=1768527016" id="am_wp-assets-js-general-js-js"></script>
+<script type="text/javascript" id="smush-lazy-load-js-before">
+/* <![CDATA[ */
+var smushLazyLoadOptions = {"autoResizingEnabled":true,"autoResizeOptions":{"precision":5,"skipAutoWidth":true}};
+//# sourceURL=smush-lazy-load-js-before
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://b.capital/wp-content/plugins/wp-smush-pro/app/assets/js/smush-lazy-load.min.js?ver=3.23.2" id="smush-lazy-load-js"></script>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/bcapital-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+</body>
+</html>

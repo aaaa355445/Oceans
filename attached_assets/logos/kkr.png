@@ -1,0 +1,1696 @@
+
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+
+    <title>404 Error</title>
+    <meta name="content-page-ref" content="w5auWvK720YDvwt6IfO02rBI8WvAkZHnWGE4kBoeNa7ZmxFTJStXJR_9DTX3AiU_1MTx1Kor7L9Z_r_OXJWRXA"/>
+<script defer="defer" type="text/javascript" src="/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js"></script>
+<link rel="canonical" href="https://www.kkr.com/errors/404"/>
+
+    <meta name="title" content="404 Error"/>
+    
+    
+    <meta name="template" content="freeform"/>
+    <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1"/>
+
+    <meta name="robots" content="noindex, nofollow"/>
+
+    
+    
+    <meta name="coveo_api_url" content="https://platform.cloud.coveo.com"/>
+    
+
+    
+    <script>
+        window.adobeDataLayer = window.adobeDataLayer || [];
+        var pageDataLayerObject = JSON.parse("{\x22properties\x22:{\x22@type\x22:\x22kkr\u002Daem\u002Dbase\/components\/structure\/page\/basepage\x22,\x22repo:modifyDate\x22:\x222023\u002D09\u002D26T12:28:46Z\x22,\x22dc:title\x22:\x22404 Error\x22,\x22xdm:template\x22:\x22\/conf\/kkr\/settings\/wcm\/templates\/freeform\x22,\x22xdm:language\x22:\x22en\x22,\x22country\x22:\x22global\x22,\x22region\x22:\x22global\x22,\x22siteName\x22:\x22kkr\x22,\x22xdm:tags\x22:[],\x22repo:path\x22:\x22\/content\/kkr\/sites\/global\/en\/errors\/404\x22,\x22canonicalUrl\x22:\x22https:\/\/www.kkr.com\/errors\/404\x22,\x22pageName\x22:\x22404\x22,\x22pageType\x22:\x22freeform\x22,\x22environment\x22:\x22prod\x22,\x22siteSection\x22:\x22errors\x22,\x22siteSubsection1\x22:\x22404\x22,\x22siteSubsection2\x22:\x22\x22,\x22siteSubsection3\x22:\x22\x22,\x22siteSubsection4\x22:\x22\x22,\x22sitePageName\x22:\x22errors|404\x22,\x22topic\x22:\x22\x22,\x22role\x22:\x22global\x22}}");
+        var selectedJurisdiction = document.cookie.split('; ').find(row => row.startsWith('selectedJurisdiction='))?.split('=')[1] || '';
+        if (pageDataLayerObject !== null) {
+            (function () {
+                function getLocalTimestamp() {
+                    var now = new Date();
+                    var year = now.getFullYear();
+                    var month = ("0" + (now.getMonth() + 1)).slice(-2);
+                    var day = ("0" + now.getDate()).slice(-2);
+                    var hour = ("0" + now.getHours()).slice(-2);
+                    var min = ("0" + now.getMinutes()).slice(-2);
+                    var sec = ("0" + now.getSeconds()).slice(-2);
+                    return year + "-" + month + "-" + day + "T" + hour + ":" + min + ":" + sec;
+                }
+
+                function pushKkrDataLayerProperties() {
+                    window.kkrDataLayer = window.kkrDataLayer || [];
+                    kkrDataLayer.push({
+                                event: "pageView",
+                                page: {
+                                    name: pageDataLayerObject.properties.sitePageName,
+                                    site_section: pageDataLayerObject.properties.siteSection,
+                                    site_subsection1: pageDataLayerObject.properties.siteSubsection1,
+                                    site_subsection2: pageDataLayerObject.properties.siteSubsection2,
+                                    site_subsection3: pageDataLayerObject.properties.siteSubsection3,
+                                    URL: window.location.href,
+                                    language: pageDataLayerObject.properties['xdm:language'],
+                                    type: pageDataLayerObject.properties.pageType,
+                                    siteName: pageDataLayerObject.properties.siteName,
+                                    country: pageDataLayerObject.properties.country,
+                                    role: pageDataLayerObject.properties.role,
+                                    jurisdiction: pageDataLayerObject.properties.jurisdiction
+                                },
+                                content: {
+                                    title : pageDataLayerObject.properties.pageName,
+                                    date  : pageDataLayerObject.properties.publicationDate,
+                                    category : pageDataLayerObject.properties.category,
+                                    topic : pageDataLayerObject.properties.topic
+                                },
+                                user: {
+                                    trafficType : pageDataLayerObject.properties.trafficType
+                                }
+
+                            });
+                }
+
+                function deferAPI() {
+                    const url = "\/content\/kkr\/sites\/global\/en\/errors\/404" +'/jcr:content.ipdetection.json';
+                    let xhr = new XMLHttpRequest();
+                    xhr.open("GET", url);
+                    xhr.send();
+                    xhr.onload = () => {
+                        const data = JSON.parse(xhr.responseText);
+                        if(data.trafficType) {
+                            pageDataLayerObject.properties.trafficType = data.trafficType;
+                            sessionStorage.setItem('trafficType',data.trafficType);
+                            pageDataLayerObject.properties.jurisdiction = selectedJurisdiction;
+                            pushKkrDataLayerProperties();
+                        } else {
+                            pageDataLayerObject.properties.trafficType = 'external';
+                            sessionStorage.setItem('trafficType','external');
+                            pageDataLayerObject.properties.jurisdiction = selectedJurisdiction;
+                            pushKkrDataLayerProperties();
+                        }
+                    };
+                }
+                pageDataLayerObject["properties"]["localTimestamp"] = getLocalTimestamp();
+                if(!sessionStorage.getItem('trafficType')) {
+                    deferAPI();
+                } else {
+                    pageDataLayerObject.properties.trafficType = sessionStorage.getItem("trafficType");
+                    pageDataLayerObject.properties.jurisdiction = selectedJurisdiction;
+                    pushKkrDataLayerProperties();
+                }
+                adobeDataLayer.push({
+                    page: pageDataLayerObject,
+                    event: 'cmp:show',
+                    eventInfo: {
+                        path: 'page.properties'
+                    }
+                });
+            })();
+        }
+    </script>
+
+    
+
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="KKR"/>
+    <meta property="og:title" content="404 Error"/>
+    <meta property="og:url" content="https://www.kkr.com/errors/404"/>
+    
+    
+    
+
+    <meta name="twitter:card" content="summary_large_image"/>
+    
+    
+    
+
+    <!-- Script to handle adobe target flicker issue. -->
+    <script>
+        !function(e,a,n,t){var i=e.head;if(i){
+            if (a) return;
+            var o=e.createElement("style");
+            o.id="alloy-prehiding",o.innerText=n,i.appendChild(o),setTimeout(function(){o.parentNode&&o.parentNode.removeChild(o)},t)}}
+        (document, document.location.href.indexOf("adobe_authoring_enabled") !== -1, ".personalization-container { opacity: 0 !important }", 3000);
+    </script>
+    <!-- Script to handle adobe target flicker issue. -->
+
+    
+
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+
+    
+
+
+        <script type="text/javascript" src="//assets.adobedtm.com/440b88e6f573/ff1ac198b3c0/launch-639e0d8c87c5.min.js" async></script>
+
+
+    
+    
+    
+<link rel="stylesheet" href="/etc.clientlibs/kkr-aem-base/clientlibs/clientlib-dependencies.lc-d1a93155cf91a9a84eac335e179cf329-lc.min.css" type="text/css">
+<link rel="stylesheet" href="/etc.clientlibs/kkr/clientlibs/clientlib-all.lc-45d5110db579089ce66dcf9202fb3031-lc.min.css" type="text/css">
+
+
+
+
+
+    
+
+    
+        <link rel="alternate" hreflang="x-default" href="https://www.kkr.com/errors/404"/>
+    
+        <link rel="alternate" hreflang="en" href="https://www.kkr.com/errors/404"/>
+    
+        <link rel="alternate" hreflang="ja-jp" href="https://www.kkr.com/jp/ja/errors/404"/>
+    
+        <link rel="alternate" hreflang="en-au" href="https://www.kkr.com/au/en/errors/404"/>
+    
+        <link rel="alternate" hreflang="ko-kr" href="https://www.kkr.com/kr/ko/errors/404"/>
+    
+        <link rel="alternate" hreflang="zh-cn" href="https://www.kkr.com/cn/zh/errors/404"/>
+    
+        <link rel="alternate" hreflang="en-sg" href="https://www.kkr.com/sg/en/errors/404"/>
+    
+        <link rel="alternate" hreflang="fr-fr" href="https://www.kkr.com/fr/fr/errors/404"/>
+    
+        <link rel="alternate" hreflang="de-de" href="https://www.kkr.com/de/de/errors/404"/>
+    
+
+    
+    <link rel="icon" href="/etc.clientlibs/kkr/clientlibs/clientlib-site/resources/favicon.ico"/>
+    <link rel="apple-touch-icon" href="/etc.clientlibs/kkr/clientlibs/clientlib-site/resources/apple-touch-icon.png"/>
+    <link rel="android-chrome" sizes="192x192" href="/etc.clientlibs/kkr/clientlibs/clientlib-site/resources/android-chrome-192x192.png"/>
+    <link rel="android-chrome" sizes="512x512" href="/etc.clientlibs/kkr/clientlibs/clientlib-site/resources/android-chrome-512x512.png"/>
+    <meta name="msapplication-square32x32logo" content="/etc.clientlibs/kkr/clientlibs/clientlib-site/resources/favicon-32x32.png"/>
+    <meta name="msapplication-square16x16logo" content="/etc.clientlibs/kkr/clientlibs/clientlib-site/resources/favicon-16x16.png"/>
+
+
+</head>
+    <body class="freeform basepage basicpage" id="page-cc89ff3f3f" data-cmp-data-layer-enabled>
+          <!-- <div class="svg-library">
+            <svg width="16" height="16" id="plus-icon" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M16 8.50003L0 8.50003L-4.37114e-08 7.50003L16 7.50003L16 8.50003Z" fill="#072535"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M8.5 3.05176e-05L8.5 16L7.5 16L7.5 3.06667e-05L8.5 3.05176e-05Z" fill="#072535"/>
+              </svg>
+          </div> -->
+        
+        
+            <a id="skip-nav" aria-label="Skip Navigation" class="basepage__skip-nav cmp-button" href="#main-content">
+                
+            </a>
+            
+            
+    
+        
+        
+            <script type="text/javascript">
+                (function () {
+                    const cleanGclid = "";
+                    if (!cleanGclid) {
+                        try {
+                            const url = new URL(window.location.href);
+
+                            if (url.searchParams.has("gclid")) {
+                                url.searchParams.delete("gclid");
+
+                                // Update URL without reloading the page
+                                window.history.replaceState(
+                                    {},
+                                    document.title,
+                                    url.pathname + url.search + url.hash
+                                );
+                            }
+
+                            // Remove cookies set by gtag / GTM auto-tagging
+                            const cookiesToClear = ["URL_entry", "URL_previous"];
+                            cookiesToClear.forEach(function (name) {
+                                document.cookie =
+                                    name +
+                                    "=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+                            });
+
+                        } catch (e) {
+                            // Fail silently
+                        }
+                    }
+                })();
+            </script>
+        
+    
+
+            
+    
+
+            
+            
+<div class="root responsivegrid">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="experiencefragment aem-GridColumn aem-GridColumn--default--12">
+<div id="experiencefragment-717ea22625" class="cmp-experiencefragment cmp-experiencefragment--header">
+
+    
+
+
+
+<div class="xf-content-height">
+    <div class="root responsivegrid">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="xf-container cmp-header--background-video-hero aem-GridColumn aem-GridColumn--default--12">
+<div class="cmp-xf-container" id="xf-container-fa616a4e20">
+
+    <div class="cmp-xf-container-experiencefragment"><div class="xfpage page basicpage">
+
+    
+
+
+
+<div class="xf-content-height">
+    <div class="root responsivegrid">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="experiencefragment aem-GridColumn aem-GridColumn--default--12">
+<div id="alert-messages" class="cmp-experiencefragment cmp-experiencefragment--alert-message-placeholder">
+
+    
+
+
+
+<div class="xf-content-height">
+    <div class="root responsivegrid">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    
+    
+</div>
+</div>
+
+</div>
+</div>
+
+    
+
+</div>
+<header class="header aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="cmp-header" id="header-38b6ab1df6" data-cmp-data-layer="{&#34;header-38b6ab1df6&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/header&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T14:56:53Z&#34;}}">
+    <div class="cmp-header__role-selector" data-link-location='headerRoleSelector'>
+
+<div class="cmp-role-selector" data-id="role-selector-19fdfe70c2">
+    <div class="cmp-role-selector__header-role" tabindex="1" data-role-label="KKR Global" aria-haspopup="dialog" role="option" aria-label="Role Selector">
+        <span class="cmp-role-selector__header-modal-link">KKR Global</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="14" viewBox="0 0 13 14" fill="none" class="cmp-role-selector__dropdown" aria-label="dropdown icon">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M7.98797e-08 4.63492L0.858531 3.75016L6.5 9.56398L12.1415 3.75016L13 4.63492L6.5 11.3335L7.98797e-08 4.63492Z" fill="white"/>
+        </svg>
+    </div>
+    <dialog class="cmp-role-selector__modal">
+        <div class="cmp-role-selector__modal-inner-content">
+            <div class="cmp-role-selector__modal-close" role="button" aria-label="Close">
+                <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle id="Ellipse 642" cx="22" cy="22" r="21.5" fill="#FFD828" stroke="#411358"/>
+                    <path id="Vector 58" d="M27.8672 16.1333L16.395 28.1452" stroke="#411358"/>
+                    <path id="Vector 59" d="M27.8672 27.8666L16.6865 16.6105" stroke="#411358"/>
+                </svg>
+            </div>
+            <!-- General Configuration -->
+            <div class="cmp-role-selector__general">
+                <h4 class="cmp-role-selector__headline">Select Your Experience</h4>
+                
+            </div>
+            <ul class="cmp-role-selector__list">
+                <li class="cmp-role-selector__global">
+                    <a autofocus tabindex="0" class="cmp-role-selector__link" href="/">
+                        <span class="cmp-role-selector__label">KKR Global</span>
+                        <p class="cmp-role-selector__desc">Learn about KKR&#39;s approach, solutions, and insights. This site is for clients, investors, shareholders, career seekers, individuals and portfolio companies.</p>
+                    </a>
+                </li>
+            
+                <li class="cmp-role-selector__wealth">
+                    <a autofocus tabindex="0" class="cmp-role-selector__link" href="/wealth">
+                        <span class="cmp-role-selector__label">Wealth Professionals</span>
+                        <p class="cmp-role-selector__desc">Learn about KKR&#39;s global wealth solutions. This site is for financial advisors, financial intermediaries, professional/accredited investors, and institutional investors. </p>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </dialog>
+</div>
+
+
+    
+</div>
+    <div class="cmp-header__menu">
+        <div class="cmp-header__menu-overlay"></div>
+        <div class="cmp-header__navbar">
+            <div class="cmp-header__header-title">
+                <div class="cmp-header__logo">
+                    <a href="/" tabindex="1" aria-label="KKR logo" title="KKR" data-link-location='mainHeader'>
+                        <svg width="115" height="28" viewBox="0 0 115 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M25.8164 28L12.7227 13.2658L4.51915 19.4915V28H0V0H4.51915V14.4983L23.5967 0H30.1096L16.1839 10.5951L31.6148 28H25.8164Z" fill="#49004B"/>
+                            <path d="M68.1026 28L55.0098 13.2658L46.8035 19.4915V28H42.2835V0H46.8035V14.4983L65.8839 0H72.3958L58.4692 10.5951L73.9037 28H68.1026Z" fill="#49004B"/>
+                            <path d="M109.764 28L102.391 17.3247H88.6136V28H84.1027V0H105.589C111.311 0 114.768 3.40303 114.768 8.81712C114.768 13.7641 111.759 16.398 107.695 17.0916L115 28.0009H109.764V28ZM110.144 8.81618C110.144 5.71985 108.295 4.2118 104.503 4.2118H88.6136V13.1063H104.909C108.295 13.1063 110.144 11.5605 110.144 8.81618Z" fill="#49004B"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="cmp-header__navbar-pagetitle">
+                    404 Error
+                </div>
+            </div>
+
+            <div class="cmp-header__right-block">
+                <div class="cmp-header__search">
+                    <a href="/search" tabindex="2" aria-label="Search" data-link-location='mainHeader'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="22.7" viewBox="0 0 22 25" fill="none">
+                            <path d="M14.5029 16.7676L21.0386 23.5711" stroke="#49004B" stroke-width="1.8"/>
+                            <path d="M17.9426 10.2587C17.9426 14.9541 14.1363 18.7605 9.44085 18.7605C4.74544 18.7605 0.939062 14.9541 0.939062 10.2587C0.939062 5.56331 4.74544 1.75693 9.44085 1.75693C14.1363 1.75693 17.9426 5.56331 17.9426 10.2587Z" stroke="#49004B" stroke-width="1.8"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="cmp-header__login" aria-label="login">
+                    <a href="/login" aria-label="login" tabindex="3" data-link-location='mainHeader'>
+                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" aria-label="login icon" xmlns="http://www.w3.org/2000/svg">
+                            <g id="Login">
+                                <g id="Vector">
+                                    <path d="M21.9105 22.0838H2.74046C2.46193 22.0838 2.23599 21.8515 2.23599 21.565C2.23599 15.8449 6.76201 11.1914 12.325 11.1914C17.8771 11.1914 22.3965 15.8263 22.414 21.5314C22.4148 21.5427 22.4151 21.554 22.4151 21.5653C22.4151 21.8518 22.189 22.0838 21.9105 22.0838ZM3.25856 21.0464H21.3911C21.1285 16.1386 17.1624 12.2286 12.3251 12.2286C7.48742 12.2288 3.52099 16.1388 3.25856 21.0464Z" fill="#49004B"/>
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M21.9105 22.0838C22.189 22.0838 22.4151 21.8518 22.4151 21.5653C22.4151 21.554 22.4148 21.5427 22.414 21.5314C22.3965 15.8263 17.8771 11.1914 12.325 11.1914C6.76201 11.1914 2.23599 15.8449 2.23599 21.565C2.23599 21.8515 2.46193 22.0838 2.74046 22.0838H21.9105ZM21.8178 22.2854H2.74046C2.35361 22.2854 2.03984 21.9628 2.03984 21.565C2.03984 15.7335 6.65368 10.9897 12.325 10.9897C17.9833 10.9897 22.5893 15.7114 22.6102 21.5249C22.6109 21.5384 22.6113 21.5518 22.6113 21.5653C22.6113 21.9633 22.2975 22.2857 21.9106 22.2857L21.8178 22.2854ZM21.3911 21.0464C21.3875 20.979 21.3832 20.9117 21.3782 20.8447C21.0193 16.0319 17.0959 12.2286 12.3251 12.2286C7.55388 12.2288 3.63058 16.0321 3.27193 20.8447C3.26693 20.9117 3.26217 20.979 3.25856 21.0464H21.3911ZM3.46866 20.8447H21.1815C20.8231 16.1434 16.9875 12.4303 12.3251 12.4303C7.66231 12.4305 3.8268 16.1436 3.46866 20.8447Z" fill="#49004B"/>
+                                    <path d="M12.3251 12.2286C9.55997 12.2286 7.31038 9.91529 7.31038 7.07217C7.31038 4.22904 9.56003 1.91591 12.3251 1.91591C15.0903 1.91591 17.3399 4.22904 17.3399 7.07217C17.3401 9.91529 15.0904 12.2286 12.3251 12.2286ZM12.3251 2.95305C10.1162 2.95305 8.31928 4.80087 8.31928 7.07193C8.31928 9.34324 10.1163 11.1914 12.325 11.1914C14.534 11.1914 16.331 9.343 16.331 7.07193C16.3312 4.80063 14.5341 2.95305 12.3251 2.95305Z" fill="#49004B"/>
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M16.1349 7.07192C16.135 4.91203 14.4258 3.15473 12.3251 3.15473C10.2245 3.15473 8.51543 4.91224 8.51543 7.07193C8.51543 9.23184 10.2246 10.9897 12.325 10.9897C14.4257 10.9897 16.1349 9.2316 16.1349 7.07192ZM12.3251 12.4303C9.45164 12.4303 7.11423 10.0267 7.11423 7.07217C7.11423 4.11766 9.4517 1.71423 12.3251 1.71423C15.1986 1.71423 17.5361 4.11766 17.5361 7.07217C17.5362 10.0267 15.1987 12.4303 12.3251 12.4303ZM16.331 7.07193C16.3312 4.80063 14.5341 2.95305 12.3251 2.95305C10.1162 2.95305 8.31928 4.80087 8.31928 7.07193C8.31928 9.34324 10.1163 11.1914 12.325 11.1914C14.534 11.1914 16.331 9.343 16.331 7.07193ZM7.31038 7.07217C7.31038 9.91529 9.55997 12.2286 12.3251 12.2286C15.0904 12.2286 17.3401 9.91529 17.3399 7.07217C17.3399 4.22904 15.0903 1.91591 12.3251 1.91591C9.56003 1.91591 7.31038 4.22904 7.31038 7.07217Z" fill="#49004B"/>
+                                </g>
+                            </g>
+                        </svg>
+                    </a>
+                </div>
+                <button id="cmp-header__hamburgerBtn" tabindex="4" class="hamburger-wrapper" aria-label="Toggle Navigation Menu" aria-expanded="false" data-link-location='mainHeader'>
+                    <!-- <div class="mobile-nav-icon" aria-hidden="true"></div> -->
+                    <svg class="cmp-header__hamberger" width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g id="Hamburger">
+                            <path id="Vector (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M22.6113 3.38217H2.03985V1L22.6113 1V3.38217ZM22.6113 13.1911H2.03985V10.8089H22.6113V13.1911ZM14.6113 23H2.03985V20.6178H14.6113V23Z" fill="#49004B"/>
+                        </g>
+                    </svg>
+                    <svg class="cmp-header__close" width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g id="Hamburger">
+                            <g id="Group 3215">
+                                <g id="Vector">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M2.89697 20.9345L20.3464 2.57147L21.7541 3.92273L4.30466 22.2858L2.89697 20.9345Z" fill="white"/>
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M4.73483 3.28729L21.7408 20.4949L20.3597 21.8736L3.35378 4.66604L4.73483 3.28729Z" fill="white"/>
+                                </g>
+                            </g>
+                        </g>
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+        <div class="cmp-header__nav-search">
+            <img class="cmp-header__bg-ampersend" src="/content/experience-fragments/kkr/sites/global/en/structural-fragments/header/master/_jcr_content/root/header/bgImage.coreimg.svg/1772117813303/header-ampersand-image.svg"/>
+            <div class="cmp-header__nav-search-container">
+                <div class="cmp-header__expaneded-container">
+                    <div class="cmp-header__menu-container">
+                        <div class="cmp-header__primary-nav" data-link-location='headerPrimaryNavigation'>
+<nav class="cmp-navigation" role="navigation" itemscope itemtype="http://schema.org/SiteNavigationElement" id="navigation-911cd5c52b" data-cmp-data-layer="{&#34;navigation-911cd5c52b&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/content/navigation&#34;,&#34;repo:modifyDate&#34;:&#34;2025-11-07T22:25:08Z&#34;}}">
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-911cd5c52b-item-2f5f98e326" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-2f5f98e326&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-01-29T21:09:43Z&#34;,&#34;dc:title&#34;:&#34;About&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <span role="link" aria-label="About" class="menu-title">About</span>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        <div class="cmp-navigation__item-link-desc">A leading global investment firm founded in 1976</div>
+        <div class="cmp-button--color-secondary">
+            <a href="/about" target="_self" class="cmp-navigation__item-learn-more cmp-button" role="menuitem"> <span class="cmp-button__text">Learn More</span></a>
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-a73e88ac92" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-a73e88ac92&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-07-29T20:07:47Z&#34;,&#34;dc:title&#34;:&#34;History&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/history&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/history" target="_self" data-cmp-clickable aria-label="History" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="History" class="menu-title">History</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-31572a5cff" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-31572a5cff&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-09T16:54:38Z&#34;,&#34;dc:title&#34;:&#34;Our People&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/our-people&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/our-people" target="_self" data-cmp-clickable aria-label="Our People" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Our People" class="menu-title">Our People</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-64cf93d09b" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-64cf93d09b&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-03-10T19:42:09Z&#34;,&#34;dc:title&#34;:&#34;Institutional Investors&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/institutional-investors&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/institutional-investors" target="_self" data-cmp-clickable aria-label="Institutional Investors" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Institutional Investors" class="menu-title">Institutional Investors</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-09650e040d" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-09650e040d&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T15:45:08Z&#34;,&#34;dc:title&#34;:&#34;Global Wealth Solutions&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/global-wealth-solutions&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/global-wealth-solutions" target="_self" data-cmp-clickable aria-label="Global Wealth" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Global Wealth" class="menu-title">Global Wealth</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-e528840bb5" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-e528840bb5&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-07-30T13:02:17Z&#34;,&#34;dc:title&#34;:&#34;Family Capital&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/family-capital&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/family-capital" target="_self" data-cmp-clickable aria-label="Family Capital" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Family Capital" class="menu-title">Family Capital</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-911cd5c52b-item-9b71f9c164" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-9b71f9c164&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-08-06T21:02:56Z&#34;,&#34;dc:title&#34;:&#34;Our Approach&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <span role="link" aria-label="Approach" class="menu-title">Approach</span>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        <div class="cmp-navigation__item-link-desc">A network of expert resources supporting our investments</div>
+        <div class="cmp-button--color-secondary">
+            <a href="/approach" target="_self" class="cmp-navigation__item-learn-more cmp-button" role="menuitem"> <span class="cmp-button__text">Learn More</span></a>
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-d8c8718bc7" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-d8c8718bc7&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-03T20:51:37Z&#34;,&#34;dc:title&#34;:&#34;Delivering Better Outcomes&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach/delivering-better-outcomes&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach/delivering-better-outcomes" target="_self" data-cmp-clickable aria-label="Delivering Better Outcomes" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Delivering Better Outcomes" class="menu-title">Delivering Better Outcomes</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-c1860bbae4" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-c1860bbae4&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-03T20:53:24Z&#34;,&#34;dc:title&#34;:&#34;Ownership Cultures&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach/ownership-cultures&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach/ownership-cultures" target="_self" data-cmp-clickable aria-label="Ownership Cultures" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Ownership Cultures" class="menu-title">Ownership Cultures</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-2422175a09" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-2422175a09&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-10-17T14:54:15Z&#34;,&#34;dc:title&#34;:&#34;Shared Success&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach/shared-success&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach/shared-success" target="_self" data-cmp-clickable aria-label="Shared Success" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Shared Success" class="menu-title">Shared Success</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-c5e41bb506" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-c5e41bb506&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-07-31T14:11:48Z&#34;,&#34;dc:title&#34;:&#34;Sustainability&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach/sustainability&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach/sustainability" target="_self" data-cmp-clickable aria-label="Sustainability" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Sustainability" class="menu-title">Sustainability</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-911cd5c52b-item-a08a53c2f1" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-a08a53c2f1&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-08-21T18:14:56Z&#34;,&#34;dc:title&#34;:&#34;Invest&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <span role="link" aria-label="Invest" class="menu-title">Invest</span>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        <div class="cmp-navigation__item-link-desc">Delivering asset management, capital markets and insurance solutions to our clients and partners around the world</div>
+        <div class="cmp-button--color-secondary">
+            <a href="/invest" target="_self" class="cmp-navigation__item-learn-more cmp-button" role="menuitem"> <span class="cmp-button__text">Learn More</span></a>
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-c6e0657100" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-c6e0657100&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T16:52:49Z&#34;,&#34;dc:title&#34;:&#34;Private Equity&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/private-equity&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/private-equity" target="_self" data-cmp-clickable aria-label="Private Equity" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Private Equity" class="menu-title">Private Equity</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-8f04cdd2dc" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-8f04cdd2dc&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T16:49:48Z&#34;,&#34;dc:title&#34;:&#34;Infrastructure&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/infrastructure&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/infrastructure" target="_self" data-cmp-clickable aria-label="Infrastructure" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Infrastructure" class="menu-title">Infrastructure</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-0011e5c635" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-0011e5c635&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T21:39:19Z&#34;,&#34;dc:title&#34;:&#34;Real Estate&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/real-estate&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/real-estate" target="_self" data-cmp-clickable aria-label="Real Estate" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Real Estate" class="menu-title">Real Estate</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-0510bf5f28" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-0510bf5f28&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T16:47:46Z&#34;,&#34;dc:title&#34;:&#34;Credit&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/credit&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/credit" target="_self" data-cmp-clickable aria-label="Credit" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Credit" class="menu-title">Credit</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-3a46846446" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-3a46846446&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T22:04:55Z&#34;,&#34;dc:title&#34;:&#34;Capital Markets&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/capital-markets&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/capital-markets" target="_self" data-cmp-clickable aria-label="Capital Markets" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Capital Markets" class="menu-title">Capital Markets</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-3f0b63dab5" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-3f0b63dab5&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-06-17T18:36:53Z&#34;,&#34;dc:title&#34;:&#34;Insurance&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/insurance&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/insurance" target="_self" data-cmp-clickable aria-label="Insurance" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Insurance" class="menu-title">Insurance</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-a9335cd02a" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-a9335cd02a&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-10-15T13:46:34Z&#34;,&#34;dc:title&#34;:&#34;Strategic Partnerships&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/strategic-partnerships&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/strategic-partnerships" target="_self" data-cmp-clickable aria-label="Strategic Partnerships" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Strategic Partnerships" class="menu-title">Strategic Partnerships</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-911cd5c52b-item-8265108558" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-8265108558&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T21:22:07Z&#34;,&#34;dc:title&#34;:&#34;Insights&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/insights&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <span role="link" aria-label="Insights" class="menu-title">Insights</span>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        <div class="cmp-navigation__item-link-desc">Our perspectives on today’s markets, investment opportunities, and challenges</div>
+        <div class="cmp-button--color-secondary">
+            <a href="/insights" target="_self" class="cmp-navigation__item-learn-more cmp-button" role="menuitem"> <span class="cmp-button__text">Learn more</span></a>
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-8265108558" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-8265108558&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T21:22:07Z&#34;,&#34;dc:title&#34;:&#34;Insights&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/insights&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    
+    <a href="/insights#categoryTagId=insights-categories:macro-insights" target="_self" data-cmp-clickable class="cmp-navigation__item-link" aria-label="Macro Insights" role="link"><span class="menu-title">Macro Insights</span></a>
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-8265108558" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-8265108558&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T21:22:07Z&#34;,&#34;dc:title&#34;:&#34;Insights&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/insights&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    
+    <a href="/insights#categoryTagId=insights-categories:investment-insights" target="_self" data-cmp-clickable class="cmp-navigation__item-link" aria-label="Investment Insights" role="link"><span class="menu-title">Investment Insights</span></a>
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-911cd5c52b-item-f66ba2b943" data-cmp-data-layer="{&#34;navigation-911cd5c52b-item-f66ba2b943&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-25T15:29:40Z&#34;,&#34;dc:title&#34;:&#34;Alternatives Unlocked&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/alternatives-unlocked&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/alternatives-unlocked" target="_self" data-cmp-clickable aria-label="Education" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Education" class="menu-title">Education</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    </ul>
+</nav>
+
+    
+
+</div>
+                        <div class="cmp-header__secondary-nav" data-link-location='headerSecondaryNavigation'>
+<nav class="cmp-navigation" role="navigation" itemscope itemtype="http://schema.org/SiteNavigationElement" id="navigation-4446e4a716" data-cmp-data-layer="{&#34;navigation-4446e4a716&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/content/navigation&#34;,&#34;repo:modifyDate&#34;:&#34;2025-08-12T18:49:00Z&#34;}}">
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-4446e4a716-item-f46b25e947" data-cmp-data-layer="{&#34;navigation-4446e4a716-item-f46b25e947&#34;:{&#34;@type&#34;:&#34;foundation/components/redirect&#34;,&#34;repo:modifyDate&#34;:&#34;2025-01-21T10:37:08Z&#34;,&#34;dc:title&#34;:&#34;KKR&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/language-masters/en&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/redirectpage&#34;}}" role="none">
+        
+    
+    <a href="https://ir.kkr.com/" target="_blank" rel="noopener noreferrer" data-cmp-clickable class="cmp-navigation__item-link" aria-label="Investor Relations" role="link"><span class="menu-title">Investor Relations</span></a>
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-4446e4a716-item-f46b25e947" data-cmp-data-layer="{&#34;navigation-4446e4a716-item-f46b25e947&#34;:{&#34;@type&#34;:&#34;foundation/components/redirect&#34;,&#34;repo:modifyDate&#34;:&#34;2025-01-21T10:37:08Z&#34;,&#34;dc:title&#34;:&#34;KKR&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/language-masters/en&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/redirectpage&#34;}}" role="none">
+        
+    
+    <a href="https://media.kkr.com/" target="_blank" rel="noopener noreferrer" data-cmp-clickable class="cmp-navigation__item-link" aria-label="Media Center" role="link"><span class="menu-title">Media Center</span></a>
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-4446e4a716-item-0f796e4b50" data-cmp-data-layer="{&#34;navigation-4446e4a716-item-0f796e4b50&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-11-13T17:00:19Z&#34;,&#34;dc:title&#34;:&#34;Careers&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/careers&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/careers" target="_self" data-cmp-clickable aria-label="Careers" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Careers" class="menu-title">Careers</span></a>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        
+        <div class="cmp-button--color-secondary">
+            
+        </div>
+    </div>
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-4446e4a716-item-2bf2c9450a" data-cmp-data-layer="{&#34;navigation-4446e4a716-item-2bf2c9450a&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-23T23:34:04Z&#34;,&#34;dc:title&#34;:&#34;Locations&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/locations&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/locations" target="_self" data-cmp-clickable aria-label="Locations" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Locations" class="menu-title">Locations</span></a>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        
+        <div class="cmp-button--color-secondary">
+            
+        </div>
+    </div>
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-4446e4a716-item-84a0c51bd1" data-cmp-data-layer="{&#34;navigation-4446e4a716-item-84a0c51bd1&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-12-18T19:12:06Z&#34;,&#34;dc:title&#34;:&#34;Contact&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/contact&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/contact" target="_self" data-cmp-clickable aria-label="Contact" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Contact" class="menu-title">Contact</span></a>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        
+        <div class="cmp-button--color-secondary">
+            
+        </div>
+    </div>
+
+        
+    </li>
+
+    </ul>
+</nav>
+
+    
+
+</div>
+                    </div>
+                    <div class="cmp-header__featured" tabindex="33">
+                        <a href="/insights/total-portfolio-approach" data-link-location='headerFeaturedNavigation'>
+                            <img src="/content/experience-fragments/kkr/sites/global/en/structural-fragments/header/master/_jcr_content/root/header/featuredImage.coreimg.jpeg/1772117813303/totalportfolioapproach-nav-440x532.jpeg" alt="Featured card"/>
+                            <div class="cmp-header__featured-content-block">
+                                <div class="cmp-header__featured-description">
+                                    <div class="eyebrow-sm" tabindex="34">FEATURED INSIGHT</div>
+                                    <h6>The Total Portfolio Approach
+                                        <svg class="arrow-icon" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <g id="Group 297">
+                                                <g id="Ellipse 17">
+                                                    <circle cx="14" cy="14" r="13.5" fill="#FFA500"/>
+                                                    <circle cx="14" cy="14" r="13.5" stroke="#FFA500"/>
+                                                </g>
+                                                <path id="Vector (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M19.9404 13.553L7 13.553L7 14.353L20.9061 14.353L21.1889 13.6701L15.0621 7.54329L14.4964 8.10897L19.9404 13.553ZM14.9368 19.5438L19.4748 15.0058L20.0405 15.5715L15.5025 20.1095L14.9368 19.5438Z" fill="#49004B"/>
+                                            </g>
+                                        </svg>
+                                    </h6>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <a class="cmp-header__anchorToHamburgerBtn cmp-button" href="#cmp-header__hamburgerBtn" data-link-location='mainHeader'>
+                    Skip to Menu Toggle Button
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    
+
+</header>
+<div class="geo-referrer-modal aem-GridColumn aem-GridColumn--default--12">
+
+<div id="geo-referrer-modal-bb12b96477" data-api-url="/content/kkr/sites/global/en/errors/404/jcr:content.regiondetection.json" class="cmp-geo-referrer-modal">
+
+    <!-- Modal Content -->
+     
+    <dialog class="cmp-geo-referrer-modal__container" role="dialog" aria-modal="true">
+        <div class="cmp-geo-referrer-modal__modal-close" autofocus role="button" aria-label="Close">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle id="Ellipse 642" cx="22" cy="22" r="21.5" fill="#FFD828" stroke="#411358"/>
+                <path id="Vector 58" d="M27.8672 16.1333L16.395 28.1452" stroke="#411358"/>
+                <path id="Vector 59" d="M27.8672 27.8666L16.6865 16.6105" stroke="#411358"/>
+            </svg>
+        </div>
+        <div class="cmp-geo-referrer-modal__inner">
+            <!-- Loop through each geo referrer configuration -->
+            <div>
+                <div class="cmp-geo-referrer-modal__config" data-country="SG">
+
+                    <!-- Modal Header -->
+                    <div class="cmp-geo-referrer-modal__header">
+                        <h3 class="cmp-geo-referrer-modal__title">You appear to be located in Singapore</h3>
+                    </div>
+
+                    <!-- Modal Body -->
+                    <div class="cmp-geo-referrer-modal__body">
+                        <div class="cmp-geo-referrer-modal__description">
+                            Do you want to be redirected to the KKR Singapore website?
+                        </div>
+                    </div>
+
+                    <!-- Modal Footer -->
+                    <div class="cmp-geo-referrer-modal__footer">
+                        <a href="/sg/en" data-cta="1" class="cmp-geo-referrer-modal__cta cmp-button cmp-button--primary">
+                            <span class="cmp-button__text">Take Me to KKR Singapore</span>
+                        </a>
+                        <a href="javascript:void(0)" data-cta="1" class="cmp-geo-referrer-modal__continue cmp-button--color-secondary" data-continue-button>
+                             <span class="cmp-button__text">Continue Browsing</span>
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
+</div>
+
+
+    
+
+</div>
+
+    
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+
+
+    
+
+</div>
+
+    
+</div>
+</div>
+
+</div>
+</div>
+
+    
+
+</div>
+<main class="main-wrapper responsivegrid aem-GridColumn aem-GridColumn--default--12" data-link-location="mainContainer" id="main-content">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="grid-container cmp-grid--site-width cmp-grid-container--padded-horizontal grid-slate-color aem-GridColumn aem-GridColumn--default--12">
+
+<div class="cmp-grid-container" id="grid-container-d5a2532af9" data-cmp-data-layer="{&#34;grid-container-d5a2532af9&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/content/grid-container&#34;,&#34;repo:modifyDate&#34;:&#34;2023-08-08T05:30:05Z&#34;}}">
+    
+    
+    <div class="cmp-grid-container__items">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="spacer aem-GridColumn aem-GridColumn--default--12">
+
+<div class="cmp-spacer">
+  
+</div>
+</div>
+<div class="text aem-GridColumn aem-GridColumn--default--12">
+<div class="cmp-text" data-cmp-data-layer="{&#34;text-74174c5db0&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/content/text&#34;,&#34;repo:modifyDate&#34;:&#34;2023-10-06T21:48:40Z&#34;,&#34;xdm:text&#34;:&#34;&lt;h1 style=\&#34;text-align: center;\&#34;>Page Unavailable&lt;/h1>\r\n&lt;h6 style=\&#34;text-align: center;\&#34;>We&#39;re sorry. The page you&#39;re looking for cannot be found.&lt;/h6>\r\n&lt;h6 style=\&#34;text-align: center;\&#34;>&lt;span class=\&#34;charcoal\&#34;>Click &lt;a href=\&#34;/content/kkr/sites/global/en.html\&#34;>here&lt;/a> to go to the homepage&lt;/span>&lt;/h6>\r\n&#34;}}" id="text-74174c5db0">
+    <h1 style="	text-align: center;
+">Page Unavailable</h1>
+<h6 style="	text-align: center;
+">We&#39;re sorry. The page you&#39;re looking for cannot be found.</h6>
+<h6 style="	text-align: center;
+"><span class="charcoal">Click <a href="/">here</a> to go to the homepage</span></h6>
+
+</div>
+
+    
+
+</div>
+<div class="spacer aem-GridColumn aem-GridColumn--default--12">
+
+<div class="cmp-spacer">
+  
+</div>
+</div>
+
+    
+</div>
+</div>
+</div>
+</div>
+
+    
+</div>
+</main>
+<div class="experiencefragment aem-GridColumn aem-GridColumn--default--12">
+<div id="experiencefragment-bba7c7921b" class="cmp-experiencefragment cmp-experiencefragment--footer">
+
+    
+
+
+
+<div class="xf-content-height">
+    <div class="root responsivegrid">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <footer class="footer footer--slate-color aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="cmp-footer" data-cmp-data-layer="{&#34;footer-c750daa7d0&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/footer&#34;,&#34;repo:modifyDate&#34;:&#34;2026-01-01T05:09:40Z&#34;}}" id="footer-c750daa7d0">
+    <div class="cmp-footer__bg-img cmp-footer__container" data-background-image="false" data-dynamic-media-image="false" data-lazy-loaded="true">
+        <div class="cmp-footer__column-container">
+            <div class="cmp-footer__nav-container">
+                <div class="cmp-footer__nav" data-link-location='footerTop'>
+<nav class="cmp-navigation" role="navigation" itemscope itemtype="http://schema.org/SiteNavigationElement" id="navigation-01ea990bbb" data-cmp-data-layer="{&#34;navigation-01ea990bbb&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/content/navigation&#34;,&#34;repo:modifyDate&#34;:&#34;2025-11-07T22:27:15Z&#34;}}">
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-01ea990bbb-item-2f5f98e326" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-2f5f98e326&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-01-29T21:09:43Z&#34;,&#34;dc:title&#34;:&#34;About&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about" target="_self" data-cmp-clickable aria-label="ABOUT" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="ABOUT" class="menu-title">ABOUT</span></a>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        
+        <div class="cmp-button--color-secondary">
+            
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-a73e88ac92" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-a73e88ac92&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-07-29T20:07:47Z&#34;,&#34;dc:title&#34;:&#34;History&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/history&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/history" target="_self" data-cmp-clickable aria-label="History" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="History" class="menu-title">History</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-31572a5cff" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-31572a5cff&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-09T16:54:38Z&#34;,&#34;dc:title&#34;:&#34;Our People&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/our-people&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/our-people" target="_self" data-cmp-clickable aria-label="Our People" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Our People" class="menu-title">Our People</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-64cf93d09b" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-64cf93d09b&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-03-10T19:42:09Z&#34;,&#34;dc:title&#34;:&#34;Institutional Investors&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/institutional-investors&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/institutional-investors" target="_self" data-cmp-clickable aria-label="Institutional Investors" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Institutional Investors" class="menu-title">Institutional Investors</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-09650e040d" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-09650e040d&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T15:45:08Z&#34;,&#34;dc:title&#34;:&#34;Global Wealth Solutions&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/global-wealth-solutions&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/global-wealth-solutions" target="_self" data-cmp-clickable aria-label="Global Wealth" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Global Wealth" class="menu-title">Global Wealth</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-e528840bb5" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-e528840bb5&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-07-30T13:02:17Z&#34;,&#34;dc:title&#34;:&#34;Family Capital&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/about/family-capital&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/about/family-capital" target="_self" data-cmp-clickable aria-label="Family Capital" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Family Capital" class="menu-title">Family Capital</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-01ea990bbb-item-9b71f9c164" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-9b71f9c164&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-08-06T21:02:56Z&#34;,&#34;dc:title&#34;:&#34;Our Approach&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach" target="_self" data-cmp-clickable aria-label="APPROACH" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="APPROACH" class="menu-title">APPROACH</span></a>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        
+        <div class="cmp-button--color-secondary">
+            
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-d8c8718bc7" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-d8c8718bc7&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-03T20:51:37Z&#34;,&#34;dc:title&#34;:&#34;Delivering Better Outcomes&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach/delivering-better-outcomes&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach/delivering-better-outcomes" target="_self" data-cmp-clickable aria-label="Delivering Better Outcomes" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Delivering Better Outcomes" class="menu-title">Delivering Better Outcomes</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-c1860bbae4" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-c1860bbae4&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-03T20:53:24Z&#34;,&#34;dc:title&#34;:&#34;Ownership Cultures&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach/ownership-cultures&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach/ownership-cultures" target="_self" data-cmp-clickable aria-label="Ownership Cultures" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Ownership Cultures" class="menu-title">Ownership Cultures</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-2422175a09" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-2422175a09&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-10-17T14:54:15Z&#34;,&#34;dc:title&#34;:&#34;Shared Success&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach/shared-success&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach/shared-success" target="_self" data-cmp-clickable aria-label="Shared Success" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Shared Success" class="menu-title">Shared Success</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-c5e41bb506" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-c5e41bb506&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-07-31T14:11:48Z&#34;,&#34;dc:title&#34;:&#34;Sustainability&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/approach/sustainability&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/approach/sustainability" target="_self" data-cmp-clickable aria-label="Sustainability" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Sustainability" class="menu-title">Sustainability</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-01ea990bbb-item-a08a53c2f1" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-a08a53c2f1&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-08-21T18:14:56Z&#34;,&#34;dc:title&#34;:&#34;Invest&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/invest" target="_self" data-cmp-clickable aria-label="INVEST" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="INVEST" class="menu-title">INVEST</span></a>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        
+        <div class="cmp-button--color-secondary">
+            
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-c6e0657100" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-c6e0657100&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T16:52:49Z&#34;,&#34;dc:title&#34;:&#34;Private Equity&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/private-equity&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/private-equity" target="_self" data-cmp-clickable aria-label="Private Equity" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Private Equity" class="menu-title">Private Equity</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-8f04cdd2dc" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-8f04cdd2dc&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T16:49:48Z&#34;,&#34;dc:title&#34;:&#34;Infrastructure&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/infrastructure&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/infrastructure" target="_self" data-cmp-clickable aria-label="Infrastructure" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Infrastructure" class="menu-title">Infrastructure</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-0011e5c635" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-0011e5c635&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T21:39:19Z&#34;,&#34;dc:title&#34;:&#34;Real Estate&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/real-estate&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/real-estate" target="_self" data-cmp-clickable aria-label="Real Estate" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Real Estate" class="menu-title">Real Estate</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-0510bf5f28" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-0510bf5f28&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T16:47:46Z&#34;,&#34;dc:title&#34;:&#34;Credit&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/credit&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/credit" target="_self" data-cmp-clickable aria-label="Credit" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Credit" class="menu-title">Credit</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-3a46846446" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-3a46846446&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-20T22:04:55Z&#34;,&#34;dc:title&#34;:&#34;Capital Markets&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/capital-markets&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/capital-markets" target="_self" data-cmp-clickable aria-label="Capital Markets" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Capital Markets" class="menu-title">Capital Markets</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-3f0b63dab5" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-3f0b63dab5&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-06-17T18:36:53Z&#34;,&#34;dc:title&#34;:&#34;Insurance&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/insurance&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/insurance" target="_self" data-cmp-clickable aria-label="Insurance" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Insurance" class="menu-title">Insurance</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-a9335cd02a" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-a9335cd02a&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-10-15T13:46:34Z&#34;,&#34;dc:title&#34;:&#34;Strategic Partnerships&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/strategic-partnerships&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/lobpage&#34;}}" role="none">
+        
+    <a href="/invest/strategic-partnerships" target="_self" data-cmp-clickable aria-label="Strategic Partnerships" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Strategic Partnerships" class="menu-title">Strategic Partnerships</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-eb87799c4e" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-eb87799c4e&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-03-03T18:51:29Z&#34;,&#34;dc:title&#34;:&#34;Portfolio&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/invest/portfolio&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/invest/portfolio" target="_self" data-cmp-clickable aria-label="Portfolio" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Portfolio" class="menu-title">Portfolio</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-01ea990bbb-item-8265108558" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-8265108558&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T21:22:07Z&#34;,&#34;dc:title&#34;:&#34;Insights&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/insights&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/insights" target="_self" data-cmp-clickable aria-label="INSIGHTS" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="INSIGHTS" class="menu-title">INSIGHTS</span></a>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        
+        <div class="cmp-button--color-secondary">
+            
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-8265108558" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-8265108558&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T21:22:07Z&#34;,&#34;dc:title&#34;:&#34;Insights&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/insights&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    
+    <a href="/insights#categoryTagId=insights-categories:macro-insights" target="_self" data-cmp-clickable class="cmp-navigation__item-link" aria-label="Macro Insights" role="link"><span class="menu-title">Macro Insights</span></a>
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-8265108558" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-8265108558&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-26T21:22:07Z&#34;,&#34;dc:title&#34;:&#34;Insights&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/insights&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    
+    <a href="/insights#categoryTagId=insights-categories:investment-insights" target="_self" data-cmp-clickable class="cmp-navigation__item-link" aria-label="Investment Insights" role="link"><span class="menu-title">Investment Insights</span></a>
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-f66ba2b943" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-f66ba2b943&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-25T15:29:40Z&#34;,&#34;dc:title&#34;:&#34;Alternatives Unlocked&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/alternatives-unlocked&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/alternatives-unlocked" target="_self" data-cmp-clickable aria-label="Education" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Education" class="menu-title">Education</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-01ea990bbb-item-0f796e4b50" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-0f796e4b50&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-11-13T17:00:19Z&#34;,&#34;dc:title&#34;:&#34;Careers&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/careers&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/careers" target="_self" data-cmp-clickable aria-label="CAREERS" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="CAREERS" class="menu-title">CAREERS</span></a>
+    
+
+    <div class="cmp-navigation__item-link-text">
+      <svg class="back-icon" width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="Arrow">
+        <path id="Vector 169" d="M8.87879 1L0.999999 9L8.87879 17" stroke="#FFD828"/>
+        <path id="Vector 173" d="M1 9L27 9" stroke="#FFD828"/>
+        </g>
+        </svg>
+        
+        <div class="cmp-button--color-secondary">
+            
+        </div>
+    </div>
+
+        
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-07563e4b65" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-07563e4b65&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2026-02-06T22:18:38Z&#34;,&#34;dc:title&#34;:&#34;Career Opportunities&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/careers/career-opportunities&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/careers/career-opportunities" target="_self" data-cmp-clickable aria-label="Career Opportunities" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Career Opportunities" class="menu-title">Career Opportunities</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-2ed02b136e" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-2ed02b136e&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-11-04T18:29:13Z&#34;,&#34;dc:title&#34;:&#34;Student Careers&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/careers/student-careers&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/careers/student-careers" target="_self" data-cmp-clickable aria-label="Student Careers" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Student Careers" class="menu-title">Student Careers</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-bab52236ef" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-bab52236ef&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-08-22T19:59:38Z&#34;,&#34;dc:title&#34;:&#34;Inclusive Culture&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/careers/inclusive-culture&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/careers/inclusive-culture" target="_self" data-cmp-clickable aria-label="Inclusive Culture" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Inclusive Culture" class="menu-title">Inclusive Culture</span></a>
+    
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-1" id="navigation-01ea990bbb-item-15476c1479" data-cmp-data-layer="{&#34;navigation-01ea990bbb-item-15476c1479&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/structure/page/basepage&#34;,&#34;repo:modifyDate&#34;:&#34;2025-07-30T13:02:17Z&#34;,&#34;dc:title&#34;:&#34;Citizenship&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/sites/global/en/careers/citizenship&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/freeform&#34;}}" role="none">
+        
+    <a href="/careers/citizenship" target="_self" data-cmp-clickable aria-label="Citizenship" class="cmp-navigation__item-link" role="menuitem"><span role="link" aria-label="Citizenship" class="menu-title">Citizenship</span></a>
+    
+
+    
+
+        
+    </li>
+
+    </ul>
+
+    </li>
+
+    </ul>
+</nav>
+
+    
+
+</div>
+                <div class="cmp-footer__nav_additional" data-link-location='footerTop'>
+<nav class="cmp-navigation" role="navigation" itemscope itemtype="http://schema.org/SiteNavigationElement" id="navigation-86b0d6119d" data-cmp-data-layer="{&#34;navigation-86b0d6119d&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/content/navigation&#34;,&#34;repo:modifyDate&#34;:&#34;2023-09-12T21:45:12Z&#34;}}">
+    <ul class="cmp-navigation__group" role="menu">
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-86b0d6119d-item-f46b25e947" data-cmp-data-layer="{&#34;navigation-86b0d6119d-item-f46b25e947&#34;:{&#34;@type&#34;:&#34;foundation/components/redirect&#34;,&#34;repo:modifyDate&#34;:&#34;2025-01-21T10:37:08Z&#34;,&#34;dc:title&#34;:&#34;KKR&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/language-masters/en&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/redirectpage&#34;}}" role="none">
+        
+    
+    <a href="https://portal.kkr.com/" target="_blank" rel="noopener noreferrer" data-cmp-clickable class="cmp-navigation__item-link" aria-label="CLIENT PORTAL" role="link"><span class="menu-title">CLIENT PORTAL</span></a>
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-86b0d6119d-item-f46b25e947" data-cmp-data-layer="{&#34;navigation-86b0d6119d-item-f46b25e947&#34;:{&#34;@type&#34;:&#34;foundation/components/redirect&#34;,&#34;repo:modifyDate&#34;:&#34;2025-01-21T10:37:08Z&#34;,&#34;dc:title&#34;:&#34;KKR&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/language-masters/en&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/redirectpage&#34;}}" role="none">
+        
+    
+    <a href="https://ir.kkr.com/" target="_blank" rel="noopener noreferrer" data-cmp-clickable class="cmp-navigation__item-link" aria-label="INVESTOR RELATIONS" role="link"><span class="menu-title">INVESTOR RELATIONS</span></a>
+
+    
+
+        
+    </li>
+
+    
+        
+    <li class="cmp-navigation__item cmp-navigation__item--level-0" id="navigation-86b0d6119d-item-f46b25e947" data-cmp-data-layer="{&#34;navigation-86b0d6119d-item-f46b25e947&#34;:{&#34;@type&#34;:&#34;foundation/components/redirect&#34;,&#34;repo:modifyDate&#34;:&#34;2025-01-21T10:37:08Z&#34;,&#34;dc:title&#34;:&#34;KKR&#34;,&#34;xdm:linkURL&#34;:&#34;/content/kkr/language-masters/en&#34;,&#34;xdm:template&#34;:&#34;/conf/kkr/settings/wcm/templates/redirectpage&#34;}}" role="none">
+        
+    
+    <a href="https://media.kkr.com/" target="_blank" rel="noopener noreferrer" data-cmp-clickable class="cmp-navigation__item-link" aria-label="MEDIA CENTER" role="link"><span class="menu-title">MEDIA CENTER</span></a>
+
+    
+
+        
+    </li>
+
+    </ul>
+</nav>
+
+    
+
+</div>
+            </div>
+            <!--            <div class="cmp_footer_subscribes"-->
+            <!--                data-sly-resource="subscribe">-->
+            <!--            </div>-->
+            <div class="cmp-footer__bottom-bar">
+                <div class="cmp-footer__bottom-bar-content">
+                    <div class="cmp-footer__nav-contacts">
+                        <div class="cmp-footer__nav-contacts-label">STAY CONNECTED:</div>
+                        <div class="cmp-footer__nav-external-pages">
+                            <ul>
+                                <li>
+                                    <a data-link-location='footerBottom' href="/contact" target="_self">CONTACT US</a>
+                                </li>
+                            </ul>
+<ul>
+                                <li>
+                                    <a data-link-location='footerBottom' href="/subscribe" target="_self">Subscribe</a>
+                                </li>
+                            </ul>
+<ul>
+                                <li>
+                                    <a data-link-location='footerBottom' href="/locations" target="_self">Locations</a>
+                                </li>
+                            </ul>
+
+                        </div>
+                        <div class="cmp-footer__communication">
+                            <div class="cmp-footer__social-links" data-link-location='footerBottom'>
+
+<div class="cmp-social-links" data-cmp-data-layer="{&#34;social-links-1e78ad055b&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/content/social-links&#34;,&#34;repo:modifyDate&#34;:&#34;2025-02-24T21:43:02Z&#34;}}" id="social-links-1e78ad055b">
+    
+        <a id="-9c457c54d7" data-cmp-clickable href="https://twitter.com/kkr_co" target="_blank" rel="noopener noreferrer" title="X" aria-label="fab fa-twitter"><i class="fab fa-twitter"></i></a>
+    
+        <a id="-ad3a2ec872" data-cmp-clickable href="https://www.linkedin.com/company/kkr/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="fab fa-linkedin-in"><i class="fab fa-linkedin-in"></i></a>
+    
+        <a id="-e4c81b9783" data-cmp-clickable href="https://www.youtube.com/@kohlbergkravisroberts" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="fab fa-youtube"><i class="fab fa-youtube"></i></a>
+    
+</div>
+
+
+    
+
+</div>
+                        </div>
+                    </div>
+                    <div class="cmp-footer__copyright-links">
+                        
+                            <a class="cmp-footer__copyright-link" data-link-location='footerBottom' href="#ot-sdk-btn" target="_self">
+                                Manage Cookies
+                            </a>
+                        
+                            <a class="cmp-footer__copyright-link" data-link-location='footerBottom' href="/privacy-and-cookies" target="_self">
+                                Privacy and Cookies
+                            </a>
+                        
+                            <a class="cmp-footer__copyright-link" data-link-location='footerBottom' href="/terms-of-use" target="_self">
+                                Terms of Use
+                            </a>
+                        
+                            <a class="cmp-footer__copyright-link" data-link-location='footerBottom' href="/security-and-fraud-awareness" target="_self">
+                                Security and Fraud
+                            </a>
+                        
+                            <a class="cmp-footer__copyright-link" data-link-location='footerBottom' href="/compliance" target="_self">
+                                Compliance
+                            </a>
+                        
+                            <a class="cmp-footer__copyright-link" data-link-location='footerBottom' href="/disclosures" target="_self">
+                                Disclosures
+                            </a>
+                        
+                            <a class="cmp-footer__copyright-link" data-link-location='footerBottom' href="/accessibility-statement" target="_self">
+                                Accessibility
+                            </a>
+                        
+                    </div>
+                    <div class="cmp-footer__copyright">
+                        <div class="cmp-footer__copyright-text">
+                            © 2026 Kohlberg Kravis Roberts &amp; Co. L.P. All Rights Reserved.
+                        </div>
+                    </div>
+                </div>
+                <div class="cmp-footer__logo">
+                    <a href="/" aria-label="Footer Logo" data-link-location='footerBottom'>
+                        <svg width="115" height="28" viewBox="0 0 115 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M25.8164 28L12.7227 13.2658L4.51915 19.4915V28H0V0H4.51915V14.4983L23.5967 0H30.1096L16.1839 10.5951L31.6148 28H25.8164Z" fill="#49004B"/>
+                            <path d="M68.1026 28L55.0098 13.2658L46.8035 19.4915V28H42.2835V0H46.8035V14.4983L65.8839 0H72.3958L58.4692 10.5951L73.9037 28H68.1026Z" fill="#49004B"/>
+                            <path d="M109.764 28L102.391 17.3247H88.6136V28H84.1027V0H105.589C111.311 0 114.768 3.40303 114.768 8.81712C114.768 13.7641 111.759 16.398 107.695 17.0916L115 28.0009H109.764V28ZM110.144 8.81618C110.144 5.71985 108.295 4.2118 104.503 4.2118H88.6136V13.1063H104.909C108.295 13.1063 110.144 11.5605 110.144 8.81618Z" fill="#49004B"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    
+
+</footer>
+<div class="embedhtml contentfragment aem-GridColumn aem-GridColumn--default--12">
+
+<div class="cmp-embed-html" id="embedhtml-b19495fab2" data-cmp-data-layer="{&#34;embedhtml-b19495fab2&#34;:{&#34;@type&#34;:&#34;kkr-aem-base/components/content/embedhtml&#34;,&#34;repo:modifyDate&#34;:&#34;2023-10-04T11:47:03Z&#34;,&#34;dc:title&#34;:&#34;OneTrust Cookie Consent - Prod&#34;,&#34;elements&#34;:[{&#34;xdm:text&#34;:&#34;&lt;!-- OptanonConsentNoticeStart -->\n\n&lt;script defer src=\&#34;https://cdn.cookielaw.org/scripttemplates/otSDKStub.js\&#34;  type=\&#34;text/javascript\&#34; charset=\&#34;UTF-8\&#34; data-domain-script=\&#34;bca20a5b-a112-4fe6-a701-e0e080c9caef\&#34; >&lt;/script>\n&lt;script type=\&#34;text/javascript\&#34;>\nfunction OptanonWrapper() { }\n&lt;/script>\n&lt;!-- OptanonConsentNoticeEnd -->\n\n&lt;!-- OptanonCookieSettingsButtonStart -->\n&lt;button style=\&#34;display:none\&#34; id=\&#34;ot-sdk-btn\&#34; class=\&#34;ot-sdk-show-settings\&#34;>CookieSettings&lt;/button>\n&lt;!-- OptanonCookieSettingsButtonEnd -->\n&lt;script>\n  var link = document.querySelector(&#39;a[href=\&#34;#ot-sdk-btn\&#34;]&#39;);\n  if (link) {\n    link.addEventListener(&#39;click&#39;, function(event) {\n      event.preventDefault();\n      var targetId = link.getAttribute(&#39;href&#39;).substring(1);\n      var targetElement = document.getElementById(targetId);\n      if (targetElement) {\n        targetElement.click();\n      }\n    });\n  }\n&lt;/script>&#34;,&#34;xdm:title&#34;:&#34;Body Content&#34;}]}}">
+    <!-- OptanonConsentNoticeStart -->
+
+<script defer src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="bca20a5b-a112-4fe6-a701-e0e080c9caef"></script>
+<script type="text/javascript">
+function OptanonWrapper() { }
+</script>
+<!-- OptanonConsentNoticeEnd -->
+
+<!-- OptanonCookieSettingsButtonStart -->
+<button style="display:none" id="ot-sdk-btn" class="ot-sdk-show-settings">CookieSettings</button>
+<!-- OptanonCookieSettingsButtonEnd -->
+<script>
+  var link = document.querySelector('a[href="#ot-sdk-btn"]');
+  if (link) {
+    link.addEventListener('click', function(event) {
+      event.preventDefault();
+      var targetId = link.getAttribute('href').substring(1);
+      var targetElement = document.getElementById(targetId);
+      if (targetElement) {
+        targetElement.click();
+      }
+    });
+  }
+</script>
+</div>
+
+
+    
+
+</div>
+
+    
+</div>
+</div>
+
+</div>
+</div>
+
+    
+
+</div>
+
+    
+</div>
+</div>
+
+
+            
+    
+
+     
+
+    
+    
+<script src="/etc.clientlibs/kkr-aem-base/clientlibs/clientlib-dependencies.lc-e38d53d2c291c24bc62ed4a00c847e13-lc.min.js"></script>
+<script src="/etc.clientlibs/kkr/clientlibs/clientlib-all.lc-3c4b0898bd6ad64f790cad3e9d9fa3ba-lc.min.js"></script>
+
+
+
+    
+
+    
+
+    
+
+
+
+    
+    
+
+
+
+
+
+        
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4d6c4f2954e045a0ba774cd16d972147","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

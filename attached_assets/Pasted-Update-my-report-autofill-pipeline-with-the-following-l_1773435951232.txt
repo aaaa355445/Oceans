@@ -1,0 +1,46 @@
+Update my report autofill pipeline with the following logic for thumbnail generation.
+
+Goal:
+When I autofill a report, I need a final portrait thumbnail image for the report card/listing.
+
+Required behavior:
+1. First check whether the report already contains a usable thumbnail / cover image / hero image.
+2. If a usable thumbnail exists inside the report, extract that image exactly the way the current pipeline already does.
+3. If no usable thumbnail exists, generate one using OpenAI DALL·E with the API key I already configured.
+4. The generated thumbnail must include:
+   - the company name
+   - the report title
+5. If the source report or extracted cover is landscape, convert the final output into a portrait-style thumbnail.
+6. For landscape cases, extend or compose the image so it looks like a complete portrait card:
+   - use the same background color as the report cover page
+   - preserve the original cover styling as much as possible
+   - make it look visually continuous, not like a cropped or awkwardly padded image
+   - match the effect used for the “Indus Valley” report thumbnail
+7. If a report cover exists but is landscape, do NOT just center-crop it. Instead:
+   - detect the dominant / background color from the cover page
+   - place the cover intelligently within a portrait canvas
+   - expand the background with matching color/design treatment
+   - keep text readable and layout polished
+8. If generating a thumbnail with DALL·E, create a clean professional business-report style cover that matches consulting/report aesthetics, not cartoonish artwork.
+9. The output should always be a portrait thumbnail with a consistent aspect ratio suitable for cards/previews.
+
+Implementation requirements:
+- Reuse the existing thumbnail extraction logic wherever possible.
+- Only fall back to DALL·E when extraction fails or no thumbnail is present.
+- Add clear branching logic:
+  a) extract existing thumbnail
+  b) if missing, generate with DALL·E
+  c) if landscape, convert to polished portrait layout
+- Keep the pipeline deterministic and production-friendly.
+- Return/save the final thumbnail path so the autofill flow can use it downstream.
+
+DALL·E generation prompt requirements:
+When generating a thumbnail, use a prompt that creates:
+- a professional consulting-style report cover
+- clean typography
+- company name and report title prominently shown
+- minimal, elegant, corporate design
+- suitable for a research/report library
+- portrait orientation
+
+Please modify my existing code accordingly and show me the exact code changes.

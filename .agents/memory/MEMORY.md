@@ -1,0 +1,2 @@
+- [drizzle-kit push rename prompt](drizzle-push-rename-prompt.md) — new-table prompt can't be answered non-interactively (newline/--force both fail); create table via direct SQL DDL instead.
+- [dev server doesn't hot-reload shared/](dev-server-shared-reload.md) — after editing shared/schema.ts, restart the workflow or server keeps serving stale Zod validation / missing new columns.

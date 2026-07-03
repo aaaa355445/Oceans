@@ -1,0 +1,763 @@
+
+v0-oceans-vc-website
+Oceans VC website
+
+Publish
+
+Chat
+
+Design
+
+Git
+
+Connect
+
+Vars
+
+Template
+
+Settings
+
+No message content
+query.sql
+2d ago
+
+Read query.sql
+
+Thought for 1s
+This is a substantial multi-page project. Let me start by exploring the codebase and setting up a plan.
+
+
+Explore • 4 Files • 1 Search
+Good, I have a solid understanding of the codebase. This is a large project with 5 pages and many components. Let me set up a task plan and start building systematically.
+
+
+Planned project tasks
+Let me start with the design system, data layer, and shared components. First, let me read the existing button and other key components to understand styling patterns.
+
+
+Explore • 5 Files
+Now I have a great understanding of the existing codebase. Let me start building. I'll begin with the design system customization, data layer, and shared components.
+
+
+Updated design system
+Now let me update the layout with proper fonts and metadata, then create all the data and shared components:
+
+
+Updated layout
+Now update the globals.css font family and tailwind theme:
+
+
+Updated font config
+Now let me create the data layer and all shared components. I'll create multiple files in parallel:
+
+
+Created data layer
+Now let me create the reports store (client-side state management) and shared components:
+
+
+Created reports store
+
+Created Navbar
+
+Created Footer
+Now let me move to the Home page. Let me create all the home page components:
+
+
+Moved to home page
+
+Created Hero section
+
+Created LogoWall
+
+Created WhyJoin section
+
+Created FeaturedReports
+
+Created TeamGrid
+Now the main Home page:
+
+
+Created Home page
+Now let's build the Reports page with filters and search:
+
+
+Moved to reports page
+
+Explore • 2 Files
+Now let me create the Reports page components — the sidebar filters, report cards, and the main page:
+
+
+Created filter sidebar
+
+Created ReportCard
+
+Created ReportDetail modal
+Now let me create the main Reports page which ties everything together:
+
+
+Created Reports page
+Now let me build the Upload Report feature:
+
+
+Moved to upload feature
+
+Explore • 2 Files
+Now let me create the upload report modal and the auto-fill server action:
+
+
+Created autofill action
+
+Created Upload modal
+Now let me build the remaining pages — Admin, FAQs, and Contact:
+
+
+Moved to final pages
+Let me create all three pages in parallel:
+
+
+Created Admin page
+
+Created FAQs page
+
+Created Contact page
+Now let me check the Table component exists and verify the Label component:
+
+
+Explore • 2 Files
+All components exist. Now let me wrap the Reports page in a Suspense boundary since it uses useSearchParams:
+
+
+Read reports page
+I need to refactor the reports page to wrap the useSearchParams usage in a Suspense boundary. Let me split it into a wrapper and the actual content:
+
+
+Read full reports page
+I need to wrap this in a Suspense boundary. Let me refactor:
+
+
+Added Suspense boundary
+v1
+Now let me mark all tasks as done:
+
+
+All tasks done
+The entire Oceans platform is now built. Here's a summary of what was created:
+
+Design System — Custom deep indigo/blue accent color palette with a near-white background and charcoal foreground, matching the Accel-like VC aesthetic. Uses Inter font for premium typography.
+
+Home Page (/) — Hero with the exact headline text, a 40-logo wall grid driven by an editable array, three "Why Join" feature cards with subtle hover lifts, three featured report cards linking to the reports library, and a team section with avatar placeholders and LinkedIn icons.
+
+Reports Page (/reports) — Two-column layout with a sticky left sidebar containing collapsible checkbox filters (Sector, Sub-sectors, Authors, Year, Report Type) with "+N more" expand links, a search bar with real client-side filtering, a 3-column grid of report cards, and a detail modal with "Open Report" and "Copy Link" actions. Includes 24 dummy reports across diverse sectors.
+
+Upload Flow — Modal with URL paste + auto-fill (server action with real OG parsing attempt + mock fallback), PDF upload zone, all required form fields with sector/sub-sector dropdowns, rights confirmation checkbox, and a polished success state after submission. Admin (/admin/reports) — Tabbed moderation table (Pending/Approved/Rejected) with Approve/Reject actions. FAQs (/faqs) — 10-item accordion. Contact (/contact) — Full form with name, email, firm, role, reason dropdown, and message.
+
+
+No issues found
+
+Worked for 9m 10s
+2d ago
+Provide us with an admin panel where we can upload the reports ourself that is one, secondly ensure that we are able to change the images ourself manually, also the autofill feature while uploading the reports is not working properly we tried pasting a link and it was not able to auto-populate the name and sector
+
+2d ago
+
+Thought for 1s
+Let me start by understanding the current state of all the relevant files before making changes.
+
+
+Explore • 5 Files
+
+Thought for 6s
+Let me also read the remaining data lines and the report card component:
+
+
+Explore • 6 Files
+Now I have the full picture. Let me plan the changes:
+
+Admin panel needs upload capability — Currently it only has moderation. I need to add an upload form directly in the admin panel.
+Images need to be real & editable — Currently reports use thumbnailColor (CSS classes). I need to add an imageUrl field to the Report interface and update all report cards/detail views to show actual images or allow manual image uploads.
+Autofill is broken — The server action tries to fetch HTML and parse OG tags, but many sites block this. I need to make it more robust with better parsing, proper error handling, and smarter sector detection.
+Let me set up a task list and start:
+
+
+Planned improvements
+Good. Let me start by updating the data model to add imageUrl support and fixing the autofill action:
+
+
+Updated Report interface
+Now let me fix the autofill action to be much more robust. The current version has issues: 1) many sites block the simple fetch, 2) sector detection is hardcoded to "AI & Deeptech", 3) it doesn't try enough fallback strategies:
+
+
+Rewrote autofill action
+The autofill action is now much more robust: it streams only the first 100KB of HTML, uses multiple meta-tag extraction strategies, detects sector from keyword matching across title + description, extracts OG images, and gives clear error messages when a site blocks access. Now let me move to the admin panel:
+
+
+Moved to admin panel
+Now let me completely rewrite the admin panel to include: (1) upload form with the autofill, (2) image URL management per report, (3) moderation table with edit capabilities:
+
+
+Rewrote admin panel
+Now let me also update the upload modal used on the public reports page to also use the fixed autofill and add image URL support:
+
+
+Added image to upload modal
+
+Updated autofill handler
+Now update the reset to include imageUrl:
+
+
+Updated reset function
+Now let me add the Admin link to the navbar so it's easily accessible:
+
+
+Added admin to navbar
+Now let me move to updating all report card/detail views to render actual images:
+
+
+Moved to image updates
+Now I need to update three components that render report thumbnails: ReportCard, ReportDetail, and FeaturedReports. All three currently use thumbnailColor CSS classes — I need them to show imageUrl when available:
+
+
+Updated ReportCard images
+
+Updated ReportDetail images
+
+Updated FeaturedReports images
+v2
+
+All tasks complete
+Here's a summary of all the changes:
+
+Admin Panel (/admin/reports) — Completely rebuilt with four tabs (All, Pending, Approved, Rejected), an "Add Report" button that opens a full upload dialog with URL auto-fill, and per-report actions: Approve, Reject, Edit (opens a full edit dialog for all fields), Delete, and Change Image (click the thumbnail in the table to open a dedicated image URL dialog with live preview). Reports added from admin are auto-approved.
+
+Autofill Fix — The server action now streams only the first 100KB of HTML, uses a real browser-like User-Agent for better compatibility, tries multiple meta tag patterns (og:title, twitter:title, <title>), extracts authors from og:site_name / article:author / domain name, detects sectors via keyword matching across 14 sector categories instead of hardcoding "AI & Deeptech", and returns clear error messages when sites block access.
+
+Image Support — Added an imageUrl field to the Report interface. All three places that render report covers (ReportCard, ReportDetail, FeaturedReports) now show the actual image when an imageUrl is set, with a graceful fallback to the color placeholder. You can set images via the admin table thumbnail click, the edit dialog, or auto-fill from OG tags.
+
+
+No issues found
+
+Worked for 5m
+2d ago
+Implement admin auth using Next.js App Router + middleware + HttpOnly cookie + ADMIN_PASSWORD env var; admin routes must not be linked anywhere publicly.
+
+pasted-text.txt
+2d ago
+
+Read pasted-text.txt
+
+Thought for 2s
+Let me gather context on all the files I need to modify.
+
+
+Explore • 5 Files • 2 Searches
+Let me also read the rest of the admin page:
+
+
+Explore • 2 Files
+I have a full picture. Now I need to:
+
+Request ADMIN_PASSWORD env var
+Create lib/admin-auth.ts — session helpers (sign/verify HMAC token, cookie config)
+Create middleware.ts — protect /admin/* except /admin/login
+Create app/admin/login/page.tsx — login page
+Create app/api/admin/login/route.ts — login API route (sets cookie)
+Create app/api/admin/logout/route.ts — logout API route (clears cookie)
+Create app/admin/layout.tsx — separate admin layout (no public navbar/footer)
+Remove "Admin" link from public navbar
+Update root layout to hide navbar/footer on admin routes
+Let me start:
+
+
+Requested env var
+
+Worked for 32s
+2d ago
+
+
+No file chosen
+Drop files here to add as attachments
+
+
+/
+
+
+No Database Connected
+Connect a database like Supabase or Upstash to view, search and manage your data, all in v0
+Oceans VC website - v0 by Vercel
+query.sql
+query.sql
+Build a modern, VC-style website for a platform called Oceans — an invite-only community for India’s most elite VC/PE professionals. The UI should feel Accel-like: minimal, editorial, premium, confident, and extremely polished (clean typography, restrained color palette, airy spacing, sharp layout discipline).
+
+0) Tech + implementation requirements
+
+Next.js (App Router) + TypeScript + Tailwind CSS
+
+Use shadcn/ui components + lucide-react
+
+Structure: / (Home), /reports, /faqs, /contact, and /admin/reports
+
+Use dummy data for reports and logos (must be easy to edit)
+
+Build with modular components:
+
+Navbar, Footer
+
+LogoWall
+
+WhyJoin
+
+FeaturedReports
+
+TeamGrid
+
+ReportsFiltersSidebar
+
+ReportsGrid, ReportCard
+
+UploadReportModal (or /reports/upload)
+
+AdminModerationTable
+
+Include an admin moderation UI stub (no real auth needed, but structure should be there)
+
+Provide polished states: hover, focus, loading, empty, error (especially for “auto-fill from URL”)
+
+1) Design system / UI direction (VERY IMPORTANT — Accel-like VC aesthetic)
+Overall visual language
+
+Editorial / institutional VC feel: understated luxury, minimal chrome, strong typography, sparse but intentional accents.
+
+Use a neutral palette (near-white background + charcoal text), subtle borders, and light shadows. Avoid loud gradients.
+
+Use a single accent color (deep blue / indigo) only for CTAs and links.
+
+Layout must use:
+
+max-width container (e.g., max-w-6xl / max-w-7xl)
+
+generous vertical spacing (py-16, gap-10, etc.)
+
+clean grid alignment
+
+Use typography that looks premium:
+
+big hero headline, tight tracking, strong hierarchy
+
+comfortable line lengths
+
+lots of whitespace around sections
+
+Microinteractions:
+
+subtle hover lifts on cards (tiny translate + shadow)
+
+smooth transitions (150–250ms)
+
+Components should feel “designed,” not template-y:
+
+consistent paddings
+
+consistent border radius (e.g., rounded-xl)
+
+consistent card styling
+
+Navigation style
+
+Sticky top navbar with a thin bottom border.
+
+Left: wordmark “Oceans” (text logo is fine).
+
+Center/right: “Oceans”, “Reports”, “FAQs”, “Contact”
+
+Far right: Primary CTA button “Request Invite”
+
+On scroll: navbar remains crisp (no giant shadows; subtle blur is ok)
+
+Content tone
+
+Copy should be short, decisive, premium.
+
+Avoid casual language.
+
+2) Global layout (all pages)
+
+Sticky Header/Navbar on all pages.
+
+Footer: minimal, small text links, “© Oceans”.
+
+The site should feel like a VC firm site: clean, modern, prestigious.
+
+3) Page 1 — Home (/)
+Hero section (very VC-style, minimal)
+
+Big headline (exact text):
+“Oceans: India’s most elite invite only community of VC/PE professionals”
+
+Subheadline (exact text):
+“~400 members from 350+ funds in India”
+
+CTA row:
+
+Primary: “Request Invite”
+
+Secondary: “Explore Reports”
+
+Add a subtle supporting line under CTAs:
+“Curated network • Thesis-grade research • Member-only events”
+
+Logos section (editable 40-logo wall)
+
+Title: “Members from”
+
+Display 40 logos in a grid: 4 rows × 10 logos on desktop.
+
+Each logo should be shown as a clean monochrome tile (SVG placeholder or text mark).
+
+Logos must be driven by an editable array const logos = [...].
+
+Provide a “View more” option on mobile if needed, but default shows all 40 on desktop.
+
+Why Join Oceans?
+
+Title: “Why Join Oceans?”
+
+Three VC-style feature cards (minimal, icon + title + 1–2 lines):
+
+Network: “Network with best curated handpicked folks”
+
+Community: “Sense of community: Where everyone is willing to help”
+
+Events: “Events: Exclusive events on the best topics from the best professionals”
+
+Ensure spacing + alignment is pristine.
+
+Featured Reports (3 cards + show all)
+
+Title: “Featured Reports”
+
+Show exactly 3 report cards:
+
+Thumbnail at top (report-cover style)
+
+Title (2 lines max)
+
+Chips for sector + year
+
+Button “Read more”
+
+Below these 3 cards: a centered or full-width button:
+“Show All Reports” → /reports
+
+Team
+
+Title: “Team”
+
+4 cards with avatar placeholder circles:
+
+Ayush Mittal — Co-founder
+
+Arun Biju — Co-founder
+
+Sidharth Verma — Founding Member
+
+Manas Kumar — Founding Member
+
+Add a subtle LinkedIn icon button placeholder (no real link required)
+
+4) Page 2 — Reports (/reports)
+
+This page must be inspired by the screenshot layout described below (no screenshot will be uploaded in v0). It should feel like a high-end research library for VCs.
+
+Screenshot-inspired layout description (recreate this structure)
+
+Below the navbar, the page is a two-column layout:
+
+Left sidebar: filter panel with headings + checkbox lists
+
+Right main content: large search bar on top + grid of report cards
+
+The whole design is clean, white background, subtle dividers, modern cards.
+
+Left Sidebar Filters (sticky on desktop)
+
+Header row: “FILTERS” + small “Reset” link
+
+Filter sections as accordion/collapsible blocks, each with checkbox lists:
+
+Sector: show 8–10 items + a “+24 more” link
+
+AI & Deeptech
+
+Agritech
+
+Automobiles
+
+Climate & Sustainability
+
+Consumer Tech
+
+Content & Media
+
+EV & Renewables
+
+Education & Training
+
+(plus dummy)
+
+Sub Categories: show 8–10 items + “+117 more”
+
+AI & Analytics
+
+Adtech
+
+Advanced Manufacturing
+
+Asset based Financing
+
+Automation & Robotics
+
+Aviation
+
+(plus dummy)
+
+Authors
+
+Accel
+
+Peak XV
+
+Elevation
+
+Blume
+
+BCG
+
+Bain
+
+(plus dummy)
+
+Optional: Year (2021–2026)
+
+Optional: Report Type (Thesis, Market Map, Deep Dive, Industry Pulse)
+
+Main content area
+
+Top row:
+
+Wide search input with placeholder:
+“Search reports (e.g., Gaming, Fintech, Climate…)”
+
+Small “Clear” action on the right
+
+A primary button: “Upload a Report”
+
+Under search: result count line, e.g. “Showing 48 reports”
+
+Reports grid:
+
+3 columns desktop, 2 tablet, 1 mobile
+
+clean spacing, consistent card heights
+
+Report Card design (very important)
+
+Card layout:
+
+Top: thumbnail like a report cover
+
+Title (2 lines max)
+
+“By — Author”
+
+Tag chips: sector, sub-sector, year
+
+Bottom-right “Read More” button
+
+Interaction:
+
+hover: slight lift + subtle shadow
+
+click: open report detail view (modal or /reports/[slug])
+
+Report detail view (modal OR route)
+
+Show:
+
+Title
+
+Author
+
+Tags
+
+Short description (dummy)
+
+Source URL (if present)
+
+Buttons:
+
+“Open Report” (external link)
+
+“Copy Link”
+
+5) Upload Report capability (CRITICAL)
+
+Add a prominent “Upload a Report” entry point on /reports.
+
+Upload flow: modal or /reports/upload
+
+Form supports:
+
+Paste Report URL
+
+OR Upload PDF
+
+Smart autofill behavior (UI + stub logic)
+
+If user pastes a URL and clicks “Auto-fill from URL”:
+
+Auto-populate:
+
+Report name/title
+
+Sector
+
+Sub-sector
+
+Author/Publisher
+
+Thumbnail (prefer OG image if available; else placeholder)
+
+Implement as a server action stub or mock function:
+
+Structure so it can later be replaced by real scraping / OpenGraph parsing / LLM classification.
+
+For now: attempt OpenGraph parsing if feasible; else return mocked metadata.
+
+Upload form fields
+
+Report Title (required)
+
+Author / Publisher (required)
+
+Sector (required dropdown)
+
+Sub-sector (optional dropdown)
+
+Year (dropdown)
+
+Short description (textarea)
+
+Source URL (if applicable)
+
+Upload PDF (optional)
+
+Thumbnail image (autofilled or manually uploaded)
+
+Checkbox (required): “I confirm I have rights to share this report”
+
+Submit button: “Submit for Review”
+
+Post-submit moderation
+
+After submit, report goes to Pending state.
+
+Show a success state: “Submitted for review. You’ll see it once approved.”
+
+6) Admin moderation UI (/admin/reports)
+
+Create a clean admin page with:
+
+Title: “Report Moderation”
+
+Tabs: Pending / Approved / Rejected
+
+Pending table fields:
+
+Title
+
+Author
+
+Submitted by (dummy)
+
+Date
+
+Source URL
+
+Actions: Approve / Reject
+
+Approve → report appears on /reports
+
+Reject → moves to Rejected tab
+
+Use mock/in-memory data or local state, but organize code so it can later plug into a DB (Supabase).
+
+7) Page 3 — FAQs (/faqs)
+
+Title: “FAQs”
+
+Intro line: “Everything you need to know about Oceans and Reports.”
+
+Accordion with ~10 editable items spanning:
+
+What is Oceans?
+
+Who can join?
+
+How does invite-only work?
+
+Are reports member-only?
+
+How do report uploads work?
+
+How does moderation prevent scams/frauds?
+
+Can I share external links?
+
+How do events work?
+
+How do I contact the team?
+
+Privacy and confidentiality basics
+
+8) Page 4 — Contact (/contact)
+
+Title: “Contact Oceans”
+
+A short About block (2–3 lines):
+
+Invite-only community of VC/PE professionals in India
+
+Reports + curated network + exclusive events
+
+Contact form fields:
+
+Name
+
+Email
+
+Firm / Fund
+
+Role
+
+Reason dropdown (Request Invite, Partnership, Report Upload Question, Other)
+
+Message
+
+Submit button
+
+After submit: toast success + clear form (mock).
+
+9) Data requirements (must feel real)
+
+Create at least 24 dummy reports across multiple sectors, authors, years, and types.
+
+Ensure filters actually filter results (client-side filtering is fine).
+
+Ensure search works (title + tags).
+
+Make all logos, team members, and reports driven by editable arrays/constants.
+
+10) Final quality bar
+
+This must look like a premium VC/PE brand website (Accel-like): minimal, authoritative, and designed for elite investors. The Reports library should feel like a curated “research vault” with a crisp sidebar filter and modern report cards. Use subtle UI touches, perfect spacing, and clean typography.

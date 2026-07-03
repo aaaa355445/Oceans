@@ -1,0 +1,105 @@
+# Replit Build Prompt — Oceans
+
+> Paste everything below the line into Replit (Agent). It assumes you've already scaffolded a v1 of this site; this prompt elevates it, and the centerpiece is a signature hero animation that *is* the product.
+
+---
+
+## 0. Read this first — the one thing that matters
+
+Before you write code, understand the business, because the hero of this site has to *be* the business, not decorate it.
+
+**Oceans is India's most curated, invite-only community of ~400 venture and private-equity investors drawn from 350+ funds.** It is the opposite of a noisy WhatsApp group. Members pay once (lifetime) for a seat in a room they can't buy their way into twice: a signal-only private network, closed-door dinners, a research vault, and warm intros that move before news breaks.
+
+The name is the metaphor. An ocean is vast and mostly noise — but the few things that surface and connect are everything. **The whole site, and especially the hero, must dramatize one idea: noise → signal → connection → the inner circle.** If a visitor "gets it" in the first three seconds without reading a word, you've succeeded. Reference standard: a hero animation should explain the company the way a great product demo does — show the thing, don't list features.
+
+Do not ship a generic SaaS hero (stock skyline photo + dark overlay + centered text). That is what exists now and it must be replaced.
+
+---
+
+## 1. Audience & tone
+
+- **Who:** partners, principals, VPs, and associates at Indian VC/PE funds. Sophisticated, time-poor, allergic to hype.
+- **Tone:** confident, exclusive, understated. Editorial, not salesy. The copy already does this ("This is not a gossip group… We are not afraid to call out the BS"). Match that register — dry, sharp, a little arrogant in a way insiders find flattering.
+- **Feeling to evoke:** walking into a private members' club. Quiet, expensive, curated. Restraint is the luxury signal.
+
+---
+
+## 2. Brand system (derive everything from these tokens)
+
+**Color**
+- `--paper` #F5F1E8 — warm cream, primary light background
+- `--ink` #15151B — near-black, primary text and dark sections
+- `--indigo` #4F46E5 — royal indigo, primary accent / CTAs / the "we decode it together" gradient start
+- `--indigo-soft` #8B8DF5 — lighter indigo for gradients and node glow
+- `--haze` #6B6B72 — muted grey for secondary text
+- `--line` rgba(21,21,27,0.08) — hairline dividers
+- Signal/glow accent in the animation: warm cream-white `#FBF7EC` for "verified" nodes, indigo threads between them. Keep the palette to cream + indigo + ink. No teal, no green, no gradient soup.
+
+**Type**
+- Display: a tight, modern grotesk with personality — use **"General Sans"** or **"Switzer"** (Fontshare, free) for headlines; fall back to Inter Tight. Headlines are large, bold, tight tracking (-0.02em), mixed-weight where two-tone (black ink line + indigo line), exactly like "So much is happening. / We decode it together."
+- Body: **Inter** (or General Sans Regular), 16–18px, generous line height.
+- Eyebrows/labels: uppercase, letter-spacing 0.18em, 12px, `--haze`.
+
+**Layout & feel**
+- Generous whitespace on cream sections; dense, cinematic dark sections alternating (cream → dark → cream rhythm, as the current site does).
+- Border-radius: 14–16px on cards, pills for buttons.
+- Motion: smooth, slow, expensive. Ease curves like `cubic-bezier(0.16,1,0.3,1)`. Nothing bouncy or playful.
+
+---
+
+## 3. THE SIGNATURE HERO ANIMATION — "The Surfacing" (build this with the most care)
+
+Replace the current photo hero with a full-bleed animated canvas. The headline sits *over* it. Think of it as a 4-beat sequence on first load (~5–6s total), then a calm ambient loop. It must run at 60fps, degrade gracefully on mobile, and respect `prefers-reduced-motion`.
+
+**Visual metaphor:** a dark indigo ocean. Most points are noise that sink away; ~400 points are curated, surface, brighten, and connect into a living network — the room.
+
+**Beat 1 — Noise (0–1.5s).** Deep near-black-indigo field (radial gradient, darker at edges, faint light from above like sun through water). ~600–900 tiny dim grey dots scattered and drifting slowly with gentle Perlin/sine jitter, low opacity (0.15–0.3). This is "the market" — undifferentiated. Headline fades in over it: **"The world is changing fast."**
+
+**Beat 2 — Curation (1.5–3s).** A soft horizontal "tide line" (a faint luminous band) sweeps top-to-bottom once. As it passes each dot, ~75% dim further and drift downward/out (sink and fade to near-zero opacity); ~400 dots brighten to warm cream `#FBF7EC`, scale up slightly, and ease into stable positions forming a loose constellation across the canvas. This is the verification/curation pass — noise filtered to signal. Subhead resolves: **"At Oceans, we connect you with people as curious as you in decoding it."**
+
+**Beat 3 — Connection (3–4.5s).** Thin luminous indigo threads draw (animated stroke-dashoffset or progressive line draw) between nearby bright nodes, building a network graph — not fully connected, just enough to read as "a curated web." Threads have a subtle traveling-light pulse along them (signal moving / warm intros). A handful of nodes (6–8) carry tiny anonymized labels that fade in and out (e.g. "Partner · Seed", "Principal · Growth", "MD · PE") — never real names/firms.
+
+**Beat 4 — The room (4.5–6s).** The camera eases in ~8–12% (subtle scale + parallax), the constellation settles, and the supporting line + CTAs fade in: **"India's most curated invite-only community of ~400 VC & PE professionals from 350+ funds."** + buttons **Request Invite** (indigo) / **Explore Reports** (ghost). Then the whole thing enters a slow ambient loop: nodes breathe (micro-scale), threads pulse gently, one or two new dots occasionally surface and connect. Calm, alive, never busy.
+
+**Implementation notes**
+- Use HTML5 Canvas (or a lightweight WebGL layer) for the particle/network field — not 600 DOM nodes. `requestAnimationFrame`, capped dpr, pause when tab is hidden.
+- Cap node count on mobile (~250) and shorten the sequence.
+- `prefers-reduced-motion`: skip the sequence, render the final settled constellation as a static, elegant still with threads at rest.
+- Keep text fully legible: a soft vignette / contrast scrim behind the headline so it never fights the animation.
+- Performance budget: hero must not block first paint; headline text should be in the DOM immediately for SEO/accessibility, animation enhances it.
+
+This single element is the project. If you have to spend 60% of effort on one thing, spend it here.
+
+---
+
+## 4. Page structure (in order) — keep the real copy
+
+1. **Sticky nav** — logo "Oceans", links: Home · Reports · FAQs · Contact, plus **Request Invite** button (indigo pill). Transparent over hero, solid cream on scroll.
+2. **Hero** — "The Surfacing" animation above. Microcaption row under CTAs: *Curated WhatsApp network · Deep sector discussions · Member-only events.*
+3. **Logo wall** — eyebrow "THE BEST INVESTORS FROM THE USUAL SUSPECTS"; horizontally scrolling/auto-marquee row of fund logos (ICICI Venture, Kedaara, WestBridge, Blume, Elevation, Z47, Titan Capital, Fireside, TVS Capital, InfoEdge Ventures, RTP Global, Nexus, South Park Commons, Sorin…). Grayscale at rest, color on hover.
+4. **Manifesto (dark section)** — eyebrow "THE DECADE THAT REWRITES EVERYTHING"; two-tone headline "So much is happening. / **We decode it together.**" (second line indigo gradient); supporting line about space, robotics, clean energy, cities of tomorrow.
+5. **"Built for the inner circle." (cream)** — short positioning paragraph + a quoted line block ("This is not a gossip group…") + a **How to join** card: 3 numbered steps (Request an invite → We verify your profile → Admin review) with a Request Invite CTA.
+6. **Value grid (dark section)** — pill "LIFETIME MEMBERSHIP"; two-tone headline "Most rooms cost you nothing / **because they're worth nothing.**"; 6 feature cards: The Room You Can't Buy Your Way Into Twice · The Private Signal Channel · Member-Only Rooms & Dinners · The Research Vault · Get Help, Whenever, Wherever · Lifetime. Not a Subscription.
+7. **Pricing card** — "FOUNDING LIFETIME ACCESS", big **₹9,999 / lifetime**, "One payment. No renewals, ever." + checkmark list (verified access to ~400 investors across 350+ funds, private signal-only WhatsApp network, member-only events/dinners/founder showcases, unlimited Research Vault access). Single primary CTA.
+8. **"Why Join Oceans?" (cream)** — three image cards: Network / Community / Events.
+9. **Research section** — headline "Your unfair advantage on Indian markets."; three feature rows (Curated report library · AI-powered search · Sector intelligence) + "Explore the library" CTA.
+10. **Testimonials** — "WHAT MEMBERS SAY / Don't take our word for it." Two auto-scrolling rows of quote cards (opposite directions), each with avatar, name, role/fund. Use the existing quotes.
+11. **Featured Reports** — three report cover cards (Blume-branded covers, tags: Financial Services · 2026) + "Show All Reports".
+12. **The People** — "THE PEOPLE / The ones behind the curtain." Team cards: Ayush Mittal (Co-founder), Arun Biju (Co-founder), Sidharth Verma (Founding Member), Manas Kumar (Founding Member), each with photo, role, affiliation, LinkedIn icon.
+13. **Footer** — © 2026 Oceans + links (Reports, FAQs, Contact, Admin).
+
+---
+
+## 5. Tech & quality bar
+
+- **Stack:** Next.js (App Router) + TypeScript + Tailwind. Framer Motion for section reveals; raw Canvas/WebGL for the hero field. (If the current build is plain React/Vite, keep that — don't rewrite the stack, just upgrade the hero and styling.)
+- **Responsive:** flawless from 360px to 1920px. Test the hero on mobile specifically.
+- **Accessibility:** keyboard focus visible, semantic headings, alt text, `prefers-reduced-motion` honored, color contrast AA on text.
+- **Performance:** Lighthouse 90+ on desktop. Lazy-load below-fold images, no layout shift, hero text in DOM at first paint.
+- **Polish details:** scroll-triggered fade/translate reveals (subtle, 12–20px, staggered), hairline dividers between sections, hover states on every interactive element, smooth anchor scrolling.
+
+## 6. Definition of done
+
+A returning visitor watches the hero resolve from a sea of noise into a connected constellation and instantly understands: *this is a curated, exclusive network where signal connects.* The rest of the page reads like a private club's prospectus — restrained, confident, expensive. Nothing on the page looks like a default template.
+
+Build the hero first and show it to me before doing the rest.
